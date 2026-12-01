@@ -8,7 +8,7 @@
         "versions": ">=1.0.0 <2.0.0"
     },
     "group": "oaths-of-moment",
-    "description": "The Horus Heresy brought many warriors to madness, for it shattered oaths and broke all bonds of loyalty. In such times of turmoil, many would turn to the most extreme of methods to restore their sanity, some giving themselves over to the machine, remaking themselves in steel and cogitator. A Model with this Special Rule gains the Automata Type and other Special Rules. All Models with the Blackshields Trait and the Infantry Type in a Detachment with this Oath of Moment must replace the Infantry Type with the Automata Type. They also replace the Blackshields Tactica Special Rule, Bastard Sons of Fate, with the following Special Rule: Not modelled: Infantry Models do not change to the Automata Type in the data.",
+    "description": "The Horus Heresy brought many warriors to madness, for it shattered oaths and broke all bonds of loyalty. In such times of turmoil, many would turn to the most extreme of methods to restore their sanity, some giving themselves over to the machine, remaking themselves in steel and cogitator. A Model with this Special Rule gains the Automata Type and other Special Rules. All Models with the Blackshields Trait and the Infantry Type in a Detachment with this Oath of Moment must replace the Infantry Type with the Automata Type. They also replace the Blackshields Tactica Special Rule, Bastard Sons of Fate, with the following Special Rule:",
     "when": {
         "if": "contingent.is(subfaction:blackshields)",
         "message": "Blackshields Detachments only"
@@ -68,6 +68,27 @@
                         "to": {
                             "id": "linked-cogitator-units"
                         }
+                    }
+                }
+            ]
+        },
+        "flesh-is-weak-automata": {
+            "id": "flesh-is-weak-automata",
+            "name": "The Flesh is Weak (Automata)",
+            "selector": {
+                "profiles": {
+                    "anyOf": ["infantry"]
+                }
+            },
+            "actions": [
+                {
+                    "kind": "unitType",
+                    "profiles": {
+                        "anyOf": ["infantry"]
+                    },
+                    "replace": {
+                        "from": ["infantry"],
+                        "to": "automata"
                     }
                 }
             ]
