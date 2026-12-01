@@ -8,7 +8,7 @@
         "versions": ">=1.0.0 <2.0.0"
     },
     "group": "oaths-of-moment",
-    "description": "In many cases, Space Marine forces abandoned and betrayed during the Horus Heresy were reduced to just a few combathardened survivors. Heroes with no purpose left but to fight and die, warriors from which the war had taken everything they held dear. Such forgotten heroes were drawn to each other, and swore binding oaths to find for themselves a worthy place to die in combat. A Detachment with this Oath of Moment may only have Command Choices selected for it, but gains bonuses for those Units in Combat. A Detachment that has this Oath of Moment may only include Command Choices. All Troops Slots in a Primary or Allied Detachment with this Oath of Moment, or any Auxiliary Detachment attached to such a Detachment, are replaced with Command Slots. However, the only Units that may be chosen to fill Command Slots in a Primary or Allied Detachment with this Oath of Moment, or any Detachments linked to them, are Centurions or Centurions in Terminator Armour. All Command Choices selected for a Detachment with this Oath of Moment gain +1 to their Base Wounds Characteristic and may add +1 to one of the following Characteristics (each Model may have a different Characteristic selected): Willpower, Cool, or Intelligence. All Centurions and Centurions in Terminator Armour selected as part of a Detachment with this Oath of Moment gain the Heedless and To Fight and Die Alone Special Rule: Not modelled: Troops Slots are not turned into Command Slots, and the +1 to Willpower, Cool or Intelligence each Command Choice may take.",
+    "description": "In many cases, Space Marine forces abandoned and betrayed during the Horus Heresy were reduced to just a few combathardened survivors. Heroes with no purpose left but to fight and die, warriors from which the war had taken everything they held dear. Such forgotten heroes were drawn to each other, and swore binding oaths to find for themselves a worthy place to die in combat. A Detachment with this Oath of Moment may only have Command Choices selected for it, but gains bonuses for those Units in Combat. A Detachment that has this Oath of Moment may only include Command Choices. All Troops Slots in a Primary or Allied Detachment with this Oath of Moment, or any Auxiliary Detachment attached to such a Detachment, are replaced with Command Slots. However, the only Units that may be chosen to fill Command Slots in a Primary or Allied Detachment with this Oath of Moment, or any Detachments linked to them, are Centurions or Centurions in Terminator Armour. All Command Choices selected for a Detachment with this Oath of Moment gain +1 to their Base Wounds Characteristic and may add +1 to one of the following Characteristics (each Model may have a different Characteristic selected): Willpower, Cool, or Intelligence. All Centurions and Centurions in Terminator Armour selected as part of a Detachment with this Oath of Moment gain the Heedless and To Fight and Die Alone Special Rule: Not modelled: Troops Slots are not turned into Command Slots.",
     "when": {
         "if": "contingent.is(subfaction:blackshields)",
         "message": "Blackshields Detachments only"
@@ -68,6 +68,19 @@
                 }
             ]
         },
+        "alone-and-forgotten-characteristic": {
+            "id": "alone-and-forgotten-characteristic",
+            "name": "Alone and Forgotten (+1 Characteristic)",
+            "selector": {
+                "roles": ["command"]
+            },
+            "actions": [
+                {
+                    "kind": "slotTag",
+                    "add": ["alone-and-forgotten"]
+                }
+            ]
+        },
         "alone-and-forgotten-centurions": {
             "id": "alone-and-forgotten-centurions",
             "name": "To Fight and Die Alone",
@@ -94,6 +107,62 @@
                     "rule": {
                         "id": "to-fight-and-die-alone"
                     }
+                }
+            ]
+        }
+    },
+    "slotOptions": {
+        "alone-and-forgotten-willpower": {
+            "id": "alone-and-forgotten-willpower",
+            "name": "Willpower +1",
+            "text": "This Command Choice adds +1 to its Willpower Characteristic (Oath of Moment: Alone and Forgotten).",
+            "slotTag": "alone-and-forgotten",
+            "effects": [
+                {
+                    "kind": "stat",
+                    "changes": [
+                        {
+                            "stat": "wp",
+                            "op": "add",
+                            "value": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        "alone-and-forgotten-cool": {
+            "id": "alone-and-forgotten-cool",
+            "name": "Cool +1",
+            "text": "This Command Choice adds +1 to its Cool Characteristic (Oath of Moment: Alone and Forgotten).",
+            "slotTag": "alone-and-forgotten",
+            "effects": [
+                {
+                    "kind": "stat",
+                    "changes": [
+                        {
+                            "stat": "cl",
+                            "op": "add",
+                            "value": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        "alone-and-forgotten-intelligence": {
+            "id": "alone-and-forgotten-intelligence",
+            "name": "Intelligence +1",
+            "text": "This Command Choice adds +1 to its Intelligence Characteristic (Oath of Moment: Alone and Forgotten).",
+            "slotTag": "alone-and-forgotten",
+            "effects": [
+                {
+                    "kind": "stat",
+                    "changes": [
+                        {
+                            "stat": "in",
+                            "op": "add",
+                            "value": 1
+                        }
+                    ]
                 }
             ]
         }
