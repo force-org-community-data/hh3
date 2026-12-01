@@ -8,7 +8,7 @@
         "versions": ">=1.0.0 <2.0.0"
     },
     "group": "oaths-of-moment",
-    "description": "This band of Legiones Astartes warriors makes no use of the common weapons of their brethren, whether having purposefully cast them aside as tainted by the sins of their fellows or having been imprisoned and forcefully deprived of them. Returned to the fight, they are forced to make use of lesser weaponry, wielding mortal longarms as though they were but pistols and making desperation into a virtue. For amid the ceaseless carnage of the Horus Heresy, even the least of weapons fed the slaughter taking place on battlefields across the galaxy. A Model with this Special Rule must swap bolters and bolt pistols for other Weapons. All Models with the Blackshields Trait in a Detachment with this Oath of Moment must exchange all bolters and bolt pistols for a Weapon from the Weapons of Desperation list shown below (and such bolters and bolt pistols may not be exchanged for Weapons from any other lists). All Weapon exchanges required by this Oath of Moment are Free. Not enforced: that bolters and bolt pistols may not be exchanged for Weapons from other lists.",
+    "description": "This band of Legiones Astartes warriors makes no use of the common weapons of their brethren, whether having purposefully cast them aside as tainted by the sins of their fellows or having been imprisoned and forcefully deprived of them. Returned to the fight, they are forced to make use of lesser weaponry, wielding mortal longarms as though they were but pistols and making desperation into a virtue. For amid the ceaseless carnage of the Horus Heresy, even the least of weapons fed the slaughter taking place on battlefields across the galaxy. A Model with this Special Rule must swap bolters and bolt pistols for other Weapons. All Models with the Blackshields Trait in a Detachment with this Oath of Moment must exchange all bolters and bolt pistols for a Weapon from the Weapons of Desperation list shown below (and such bolters and bolt pistols may not be exchanged for Weapons from any other lists). All Weapon exchanges required by this Oath of Moment are Free.",
     "when": {
         "if": "contingent.is(subfaction:blackshields)",
         "message": "Blackshields Detachments only"
@@ -421,7 +421,11 @@
                                 "id": "reclaimed-heavy-stubber"
                             }
                         }
-                    ]
+                    ],
+                    "when": {
+                        "if": "unit.count(weapon:reclaimed-heavy-stubber) + unit.count(weapon:reclaimed-melee-weapon) <= floor(unit.models() / 3)",
+                        "message": "Weapons of Desperation: only one Model in every three may take a reclaimed melee weapon or reclaimed heavy stubber"
+                    }
                 },
                 "reclaimed-melee-weapon-for-bolter": {
                     "id": "reclaimed-melee-weapon-for-bolter",
@@ -440,7 +444,11 @@
                                 "id": "reclaimed-melee-weapon"
                             }
                         }
-                    ]
+                    ],
+                    "when": {
+                        "if": "unit.count(weapon:reclaimed-heavy-stubber) + unit.count(weapon:reclaimed-melee-weapon) <= floor(unit.models() / 3)",
+                        "message": "Weapons of Desperation: only one Model in every three may take a reclaimed melee weapon or reclaimed heavy stubber"
+                    }
                 },
                 "reclaimed-heavy-stubber-for-bolt-pistol": {
                     "id": "reclaimed-heavy-stubber-for-bolt-pistol",
@@ -459,7 +467,11 @@
                                 "id": "reclaimed-heavy-stubber"
                             }
                         }
-                    ]
+                    ],
+                    "when": {
+                        "if": "unit.count(weapon:reclaimed-heavy-stubber) + unit.count(weapon:reclaimed-melee-weapon) <= floor(unit.models() / 3)",
+                        "message": "Weapons of Desperation: only one Model in every three may take a reclaimed melee weapon or reclaimed heavy stubber"
+                    }
                 },
                 "reclaimed-melee-weapon-for-bolt-pistol": {
                     "id": "reclaimed-melee-weapon-for-bolt-pistol",
@@ -478,7 +490,11 @@
                                 "id": "reclaimed-melee-weapon"
                             }
                         }
-                    ]
+                    ],
+                    "when": {
+                        "if": "unit.count(weapon:reclaimed-heavy-stubber) + unit.count(weapon:reclaimed-melee-weapon) <= floor(unit.models() / 3)",
+                        "message": "Weapons of Desperation: only one Model in every three may take a reclaimed melee weapon or reclaimed heavy stubber"
+                    }
                 }
             }
         }
@@ -541,6 +557,34 @@
                 {
                     "kind": "addUpgrade",
                     "upgradeId": "weapons-of-desperation-one-in-three"
+                }
+            ]
+        },
+        "weapons-of-desperation-lock": {
+            "id": "weapons-of-desperation-lock",
+            "name": "Weapons of Desperation (only from its list)",
+            "selector": {
+                "profiles": {}
+            },
+            "actions": [
+                {
+                    "kind": "lockGear",
+                    "gear": [
+                        {
+                            "kind": "weapon",
+                            "id": "bolter"
+                        },
+                        {
+                            "kind": "weapon",
+                            "id": "bolt-pistol"
+                        }
+                    ],
+                    "except": [
+                        "weapons-of-desperation-bolter",
+                        "weapons-of-desperation-bolt-pistol",
+                        "weapons-of-desperation-one-in-three"
+                    ],
+                    "message": "Weapons of Desperation: bolters and bolt pistols may only be exchanged for a Weapon from the Weapons of Desperation list"
                 }
             ]
         }
