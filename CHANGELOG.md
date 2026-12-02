@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.0.1
 
 - Officer of the Line (X) now unlocks X Auxiliary Detachments instead of one when its Model fills a Command Slot (Legion Centurions and the named Command characters with it, Solar Auxilia Tactical Command Sections, Mechanicum Magi, Custodes Prefects, Militia Command Troops). It did nothing, so each of those slots gave only one. A High Command Unit put in a Command Slot with Special Assignment still unlocks none.
 - Legion armoury items in the shared Legion wargear lists (pistols, combi-weapons, special and heavy weapons, pintle and sponson weapons, Sergeant melee weapons, Officer wargear) are added with `addOptions` instead of each Legion overriding the whole list. The eleven Legions that did so (Alpha Legion, Blood Angels, Dark Angels, Death Guard, Emperor’s Children, Imperial Fists, Iron Hands, Iron Warriors, Night Lords, Thousand Sons, Word Bearers) keep their option ids, and their pintle and sponson lists gain the Pintle Mounted and Sponson Mounted mount notes the parent lists had gained since.
