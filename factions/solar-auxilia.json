@@ -12096,7 +12096,11 @@
             "id": "officer-of-the-line",
             "name": "Officer of the Line",
             "text": "Models with this Special Rule allow more Auxiliary Detachments to be included in an Army. If a Model with this Special Rule is selected to fill a Command Slot in any Detachment in the Crusade Force Organisation Chart, then the Controlling Player may select a number of Auxiliary Detachments equal to the value of X in the specific variant of this Special Rule instead of just one.",
-            "configurable": true
+            "configurable": true,
+            "defaultValue": "2",
+            "grants": {
+                "auxiliary": "(slot.is(role:command) and unit.is(role:command)) ? rule.value() - 1 : 0"
+            }
         },
         "automated-fire-protocols": {
             "id": "automated-fire-protocols",
