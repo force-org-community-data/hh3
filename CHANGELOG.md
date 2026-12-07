@@ -6,6 +6,13 @@
 - Combat Veterans gives +1 Leadership as well as Cool, Intelligence and Willpower, each to a maximum of 10. It gave no Leadership and had no maximum.
 - Paragon of Battle gives its +1 Attacks, Weapon Skill and Ballistic Skill to one Model with the Command Sub-Type, which splits off as “(Paragon of Battle)”, instead of to every Model in the Unit (a Tactical Command Section’s Companions gained it too). It is offered to any Prime Unit with a Command Model, as its rule says, not only to Units in Command Slots.
 - World Eaters: the Butcher-Surgeon Prime Advantage, for World Eaters Apothecary Units, gives Ravening Madmen and the new Exhortation of Butchery rule. The Sons of Bodt Auxiliary Detachment’s Prime Apothecary Slots had nothing to offer it.
+- Prime Advantages that change a Model’s wargear offer the exchange once picked, free, as an upgrade on the Unit, and the ones that say “must” flag the list until it is taken:
+    - Castellan (Imperial Fists): the Centurion exchanges its bolter for a heavy bolter, autocannon or Iliastus assault cannon, each with an augury scanner. A Castellan that takes any of the Centurion’s listed options (pair of lightning claws, melta bombs, bayonets, vexilla, cyber-familiar, or an exchange of its bolt pistol) is flagged. It had no effect before.
+    - Paladin of the Hekatonystika (Dark Angels): a Centurion exchanges its bolter, a Centurion in Terminator Armour its power weapon, for a Terranic greatsword.
+    - Phoenix Warden (Emperor’s Children): the Centurion exchanges its combi-bolter and power weapon for a Phoenix power spear.
+    - Pack Thegn (Space Wolves): an Optae with a power sword may exchange it for a frost sword or frost axe (Free) or a frost claw (+5 Points).
+- Scion Aspirant lowers Auto-repair (X) by 1 (5+ to 4+, 4+ to 3+), as well as giving Expendable (1).
+- Prime Conveyor is only offered to a Unit of a single Vehicle Model without the Super-heavy Sub-Type, as its rule says.
 
 ## 1.0.1
 

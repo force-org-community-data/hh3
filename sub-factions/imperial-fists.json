@@ -2297,6 +2297,117 @@
                 "requiredAnd": false
             },
             "gearNote": "Pintle Mounted"
+        },
+        "imperial-fists-castellan": {
+            "id": "imperial-fists-castellan",
+            "name": "Castellan",
+            "description": "A Castellan gains an augury scanner, cannot select any of the Centurion’s listed options and instead must have its bolter exchanged for one of the following for Free: heavy bolter, autocannon, Iliastus assault cannon.",
+            "perModel": {
+                "type": "single"
+            },
+            "when": {
+                "if": "unit.is(trait:castellan)",
+                "message": "Only with the Castellan Prime Advantage"
+            },
+            "options": {
+                "bolter-to-heavy-bolter": {
+                    "id": "bolter-to-heavy-bolter",
+                    "name": "Bolter to heavy bolter, with augury scanner",
+                    "cost": {
+                        "points": 0
+                    },
+                    "when": {
+                        "if": "unit.count(weapon:bolt-pistol) > 0 and unit.count(weapon:pair-of-lightning-claws) + unit.count(weapon:melta-bombs) + unit.count(weapon:bayonet) + unit.count(weapon:chain-bayonet) + unit.count(equipment:vexilla) + unit.count(equipment:cyber-familiar) == 0",
+                        "message": "A Castellan may take none of the Centurion’s listed options"
+                    },
+                    "equipmentRefs": ["augury-scanner"],
+                    "swaps": [
+                        {
+                            "from": {
+                                "kind": "weapon",
+                                "id": "bolter"
+                            },
+                            "to": {
+                                "kind": "weapon",
+                                "id": "heavy-bolter"
+                            }
+                        }
+                    ],
+                    "effects": [
+                        {
+                            "kind": "trait",
+                            "add": ["Castellan Wargear"]
+                        }
+                    ]
+                },
+                "bolter-to-autocannon": {
+                    "id": "bolter-to-autocannon",
+                    "name": "Bolter to autocannon, with augury scanner",
+                    "cost": {
+                        "points": 0
+                    },
+                    "when": {
+                        "if": "unit.count(weapon:bolt-pistol) > 0 and unit.count(weapon:pair-of-lightning-claws) + unit.count(weapon:melta-bombs) + unit.count(weapon:bayonet) + unit.count(weapon:chain-bayonet) + unit.count(equipment:vexilla) + unit.count(equipment:cyber-familiar) == 0",
+                        "message": "A Castellan may take none of the Centurion’s listed options"
+                    },
+                    "equipmentRefs": ["augury-scanner"],
+                    "swaps": [
+                        {
+                            "from": {
+                                "kind": "weapon",
+                                "id": "bolter"
+                            },
+                            "to": {
+                                "kind": "weapon",
+                                "id": "autocannon"
+                            }
+                        }
+                    ],
+                    "effects": [
+                        {
+                            "kind": "trait",
+                            "add": ["Castellan Wargear"]
+                        }
+                    ]
+                },
+                "bolter-to-iliastus-assault-cannon": {
+                    "id": "bolter-to-iliastus-assault-cannon",
+                    "name": "Bolter to Iliastus assault cannon, with augury scanner",
+                    "cost": {
+                        "points": 0
+                    },
+                    "when": {
+                        "if": "unit.count(weapon:bolt-pistol) > 0 and unit.count(weapon:pair-of-lightning-claws) + unit.count(weapon:melta-bombs) + unit.count(weapon:bayonet) + unit.count(weapon:chain-bayonet) + unit.count(equipment:vexilla) + unit.count(equipment:cyber-familiar) == 0",
+                        "message": "A Castellan may take none of the Centurion’s listed options"
+                    },
+                    "equipmentRefs": ["augury-scanner"],
+                    "swaps": [
+                        {
+                            "from": {
+                                "kind": "weapon",
+                                "id": "bolter"
+                            },
+                            "to": {
+                                "kind": "weapon",
+                                "id": "iliastus-assault-cannon"
+                            }
+                        }
+                    ],
+                    "effects": [
+                        {
+                            "kind": "trait",
+                            "add": ["Castellan Wargear"]
+                        }
+                    ]
+                }
+            },
+            "limitBy": [
+                {
+                    "kind": "weapon",
+                    "id": "bolter",
+                    "count": 1
+                }
+            ]
         }
     },
     "specialRules": {
@@ -2408,7 +2519,13 @@
             "units": {
                 "traits": ["Imperial Fists"],
                 "unitIds": ["centurion"]
-            }
+            },
+            "effects": [
+                {
+                    "kind": "trait",
+                    "add": ["Castellan"]
+                }
+            ]
         }
     },
     "unitModifiers": {
@@ -2606,6 +2723,20 @@
                     "upgradeId": "imperial-fists-decurion-sagittar-sicaran"
                 }
             ]
+        },
+        "imperial-fists-castellan": {
+            "id": "imperial-fists-castellan",
+            "name": "Castellan",
+            "selector": {
+                "traits": ["Imperial Fists"],
+                "unitIds": ["centurion"]
+            },
+            "actions": [
+                {
+                    "kind": "addUpgrade",
+                    "upgradeId": "imperial-fists-castellan"
+                }
+            ]
         }
     },
     "listRules": {
@@ -2618,6 +2749,15 @@
             "scope": "list",
             "max": 1,
             "message": "An Army may include no more than one Huscarl Terminator Retinue"
+        },
+        "castellan-wargear": {
+            "kind": "expression",
+            "id": "castellan-wargear",
+            "scope": "group",
+            "when": {
+                "if": "group.count(trait:castellan) <= group.count(trait:castellan-wargear)",
+                "message": "A Castellan must exchange its bolter for a heavy bolter, autocannon or Iliastus assault cannon (with an augury scanner), keeps its bolt pistol, and may take none of the Centurion’s listed options"
+            }
         }
     },
     "addOptions": {
