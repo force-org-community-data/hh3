@@ -3,6 +3,9 @@
 ## Unreleased
 
 - Master Sergeant gives the Champion Sub-Type. One Sergeant Model of the Prime Unit splits off as “Sergeant (Master Sergeant)” with +1 Attacks, Weapon Skill and Leadership and the Champion Sub-Type, or +1 more Leadership if it is already a Champion (a `model` effect, as Petty Warlord uses). Before, every Sergeant Model gained the Characteristics and none gained Champion.
+- Combat Veterans gives +1 Leadership as well as Cool, Intelligence and Willpower, each to a maximum of 10. It gave no Leadership and had no maximum.
+- Paragon of Battle gives its +1 Attacks, Weapon Skill and Ballistic Skill to one Model with the Command Sub-Type, which splits off as “(Paragon of Battle)”, instead of to every Model in the Unit (a Tactical Command Section’s Companions gained it too). It is offered to any Prime Unit with a Command Model, as its rule says, not only to Units in Command Slots.
+- World Eaters: the Butcher-Surgeon Prime Advantage, for World Eaters Apothecary Units, gives Ravening Madmen and the new Exhortation of Butchery rule. The Sons of Bodt Auxiliary Detachment’s Prime Apothecary Slots had nothing to offer it.
 
 ## 1.0.1
 
