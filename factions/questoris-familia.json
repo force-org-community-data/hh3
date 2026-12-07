@@ -2922,6 +2922,12 @@
             "text": "A Weapon with the Poisoned (X) Special Rule has a chance to cause a wound regardless of the target’s Toughness. When making Wound Tests for Hits that have the Poisoned (X) Special Rule, if the result of any Dice rolled is equal to or greater than the value of X attached to the specific variant of this Special Rule then a wound is caused automatically, regardless of the Toughness Characteristic used to determine the Target Number. A Hit that has this Special Rule may still inflict a wound by passing a Wound Test as normal, instead of using this Special Rule, but never inflicts more than 1 wound if it would both pass the Wound Test and trigger the Poisoned (X) Special Rule. Wounds caused using the Poison (X) Special Rule retain the AP and Damage of the Weapon and Saving Throws and Damage Mitigation Tests may be made to discard them as normal. The Poisoned (X) Special Rule has no effect on Models that have the Vehicle Type, and limited effect on Models with the Automata or Walker Types.",
             "configurable": true
         },
+        "precision": {
+            "id": "precision",
+            "name": "Precision",
+            "text": "Attacks made with the Precision (X) Special Rule are allocated by the Attacking Player, not the Defender. When any Hit Test is made for an attack with the Precision (X) Special Rule, if the result of the Dice roll, before any modifiers are applied, is equal to or greater than the value of X attached to this variant of the Precision (X) Special Rule, then if a Hit is inflicted by that roll, that Hit becomes a ‘Precision Hit’. These Precision Hits must form a separate Fire Group or Strike Group. Wound Tests are made as normal for Precision Hits and cause Precision wounds. In Step 8 of the Shooting Attack process or Step 7 of the Initiative Step sequence, when selecting a Target Model for a Fire Group or Strike Group that is made up of Precision wounds, the Target Model is not selected using the normal Rules. Instead the attacking Player chooses which Model in the Target Unit will be the Target Model, and may select any Model that is a part of that Unit. Note that Models Engaged in a Challenge cannot use this Special Rule to allocate Hits to any Model other than the enemy Model that is Engaged in the same Challenge and that any attacks which are made as Snap Shots, or for Weapons or attacks that have either the Blast (X), Barrage (X), Template or Reaping Blow (X) Special Rules, may never trigger the Precision (X) Special Rule no matter what the result of the Hit Test is.",
+            "configurable": true
+        },
         "rapid-tracking": {
             "id": "rapid-tracking",
             "name": "Rapid Tracking",
@@ -3278,6 +3284,16 @@
                 {
                     "kind": "trait",
                     "add": ["Aucteller"]
+                },
+                {
+                    "kind": "specialRule",
+                    "weapons": {
+                        "templates": ["melee"]
+                    },
+                    "rule": {
+                        "id": "precision",
+                        "value": "5+"
+                    }
                 }
             ]
         },
