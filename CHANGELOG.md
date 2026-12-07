@@ -13,6 +13,8 @@
     - Pack Thegn (Space Wolves): an Optae with a power sword may exchange it for a frost sword or frost axe (Free) or a frost claw (+5 Points).
 - Scion Aspirant lowers Auto-repair (X) by 1 (5+ to 4+, 4+ to 3+), as well as giving Expendable (1).
 - Prime Conveyor is only offered to a Unit of a single Vehicle Model without the Super-heavy Sub-Type, as its rule says.
+- Aucteller (Questoris Familia) gives Precision (5+) to the Knight’s melee weapons, a special-rule effect with the `weapons` filter of validator 2.17.0. A weapon with a ranged and a melee profile, such as the Atrapos phasecutter, gains it on its melee profile only. Questoris Familia now defines the Precision rule. It was rule text only.
+- The validator dependency and `minValidatorVersion` move to 2.17.0, so the data needs an app that supports validator 2.17.0.
 
 ## 1.0.1
 
