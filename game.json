@@ -1190,19 +1190,28 @@
                     "kind": "stat",
                     "changes": [
                         {
-                            "stat": "cl",
+                            "stat": "ld",
                             "op": "add",
-                            "value": 1
+                            "value": 1,
+                            "max": 10
                         },
                         {
-                            "stat": "wp",
+                            "stat": "cl",
                             "op": "add",
-                            "value": 1
+                            "value": 1,
+                            "max": 10
                         },
                         {
                             "stat": "in",
                             "op": "add",
-                            "value": 1
+                            "value": 1,
+                            "max": 10
+                        },
+                        {
+                            "stat": "wp",
+                            "op": "add",
+                            "value": 1,
+                            "max": 10
                         }
                     ]
                 }
@@ -1213,26 +1222,38 @@
             "name": "Paragon of Battle",
             "text": "One Model in the Unit selected to fill the Prime Slot that has the Command Sub-Type gains a bonus of +1 to its Attacks, Weapon Skill and Ballistic Skill Characteristics.",
             "slotTag": "prime",
-            "slotRoles": ["command"],
+            "units": {
+                "profiles": {
+                    "anyOf": ["command"]
+                }
+            },
             "effects": [
                 {
-                    "kind": "stat",
-                    "changes": [
+                    "kind": "model",
+                    "profiles": {
+                        "anyOf": ["command"]
+                    },
+                    "effects": [
                         {
-                            "stat": "ws",
-                            "op": "add",
-                            "value": 1
-                        },
-                        {
-                            "stat": "bs",
-                            "op": "add",
-                            "value": 1
-                        },
-                        {
-                            "stat": "a",
-                            "op": "add",
-                            "value": 1,
-                            "max": 10
+                            "kind": "stat",
+                            "changes": [
+                                {
+                                    "stat": "a",
+                                    "op": "add",
+                                    "value": 1,
+                                    "max": 10
+                                },
+                                {
+                                    "stat": "ws",
+                                    "op": "add",
+                                    "value": 1
+                                },
+                                {
+                                    "stat": "bs",
+                                    "op": "add",
+                                    "value": 1
+                                }
+                            ]
                         }
                     ]
                 }
