@@ -4894,6 +4894,84 @@
                     "count": 1
                 }
             ]
+        },
+        "space-wolves-pack-thegn": {
+            "id": "space-wolves-pack-thegn",
+            "name": "Pack Thegn",
+            "description": "A Model with the Pack Thegn Prime Advantage may have its power sword exchanged with one frost sword or frost axe for Free, or with one frost claw for +5 Points.",
+            "perModel": {
+                "type": "single"
+            },
+            "when": {
+                "if": "unit.is(trait:pack-thegn)",
+                "message": "Only with the Pack Thegn Prime Advantage"
+            },
+            "options": {
+                "power-sword-to-frost-sword": {
+                    "id": "power-sword-to-frost-sword",
+                    "name": "Power sword to frost sword",
+                    "cost": {
+                        "points": 0
+                    },
+                    "swaps": [
+                        {
+                            "from": {
+                                "kind": "weapon",
+                                "id": "power-sword"
+                            },
+                            "to": {
+                                "kind": "weapon",
+                                "id": "frost-sword"
+                            }
+                        }
+                    ]
+                },
+                "power-sword-to-frost-axe": {
+                    "id": "power-sword-to-frost-axe",
+                    "name": "Power sword to frost axe",
+                    "cost": {
+                        "points": 0
+                    },
+                    "swaps": [
+                        {
+                            "from": {
+                                "kind": "weapon",
+                                "id": "power-sword"
+                            },
+                            "to": {
+                                "kind": "weapon",
+                                "id": "frost-axe"
+                            }
+                        }
+                    ]
+                },
+                "power-sword-to-frost-claw": {
+                    "id": "power-sword-to-frost-claw",
+                    "name": "Power sword to frost claw",
+                    "cost": {
+                        "points": 5
+                    },
+                    "swaps": [
+                        {
+                            "from": {
+                                "kind": "weapon",
+                                "id": "power-sword"
+                            },
+                            "to": {
+                                "kind": "weapon",
+                                "id": "frost-claw"
+                            }
+                        }
+                    ]
+                }
+            },
+            "limitBy": [
+                {
+                    "kind": "weapon",
+                    "id": "power-sword",
+                    "count": 1
+                }
+            ]
         }
     },
     "specialRules": {
@@ -5012,6 +5090,10 @@
                             "value": 1
                         }
                     ]
+                },
+                {
+                    "kind": "trait",
+                    "add": ["Pack Thegn"]
                 }
             ]
         }
@@ -5175,6 +5257,20 @@
                     "rule": {
                         "id": "the-hunters-strike"
                     }
+                }
+            ]
+        },
+        "space-wolves-pack-thegn": {
+            "id": "space-wolves-pack-thegn",
+            "name": "Pack Thegn",
+            "selector": {
+                "traits": ["Space Wolves"],
+                "unitIds": ["optae", "optae-with-jump-pack"]
+            },
+            "actions": [
+                {
+                    "kind": "addUpgrade",
+                    "upgradeId": "space-wolves-pack-thegn"
                 }
             ]
         }

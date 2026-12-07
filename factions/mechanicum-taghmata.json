@@ -11225,7 +11225,23 @@
             "text": "This Prime Advantage may only be selected for a Unit composed of a single Model with the Vehicle Type that does not also have the Super-heavy Sub-Type. A Model for which this Prime Advantage is selected gains a bonus of +1 to its Front and Side Armour Values, to a maximum of 14, +2 to its Hull Points Characteristic. If the Unit selected includes any Models with the Transport Sub-Type, then the Transport Capacity of those Models is also modified by +2.",
             "slotTag": "prime",
             "units": {
-                "traits": ["Macrotek"]
+                "traits": ["Macrotek"],
+                "exclude": [
+                    {
+                        "profiles": {
+                            "noneOf": ["vehicle"]
+                        }
+                    },
+                    {
+                        "profiles": {
+                            "anyOf": ["super-heavy"]
+                        }
+                    }
+                ]
+            },
+            "when": {
+                "if": "unit.models() == 1",
+                "message": "Only for a Unit of a single Model"
             },
             "effects": [
                 {
@@ -11248,11 +11264,7 @@
                             "op": "add",
                             "value": 2
                         }
-                    ],
-                    "when": {
-                        "if": "unit.is(type:vehicle)",
-                        "message": "Vehicles only"
-                    }
+                    ]
                 },
                 {
                     "kind": "stat",

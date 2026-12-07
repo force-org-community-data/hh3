@@ -2750,6 +2750,144 @@
                     "count": 1
                 }
             ]
+        },
+        "emperors-children-phoenix-warden": {
+            "id": "emperors-children-phoenix-warden",
+            "name": "Phoenix Warden",
+            "description": "A Phoenix Warden must have its combi-bolter and power weapon exchanged for a Phoenix power spear for Free.",
+            "perModel": {
+                "type": "single"
+            },
+            "when": {
+                "if": "unit.is(trait:phoenix-warden)",
+                "message": "Only with the Phoenix Warden Prime Advantage"
+            },
+            "options": {
+                "combi-bolter-and-power-sword-to-phoenix-power-spear": {
+                    "id": "combi-bolter-and-power-sword-to-phoenix-power-spear",
+                    "name": "Combi-bolter and power sword to Phoenix power spear",
+                    "cost": {
+                        "points": 0
+                    },
+                    "swaps": [
+                        {
+                            "from": [
+                                {
+                                    "kind": "weapon",
+                                    "id": "combi-bolter"
+                                },
+                                {
+                                    "kind": "weapon",
+                                    "id": "power-sword"
+                                }
+                            ],
+                            "to": {
+                                "kind": "weapon",
+                                "id": "phoenix-power-spear"
+                            }
+                        }
+                    ],
+                    "effects": [
+                        {
+                            "kind": "trait",
+                            "add": ["Phoenix Warden Spear"]
+                        }
+                    ]
+                },
+                "combi-bolter-and-power-axe-to-phoenix-power-spear": {
+                    "id": "combi-bolter-and-power-axe-to-phoenix-power-spear",
+                    "name": "Combi-bolter and power axe to Phoenix power spear",
+                    "cost": {
+                        "points": 0
+                    },
+                    "swaps": [
+                        {
+                            "from": [
+                                {
+                                    "kind": "weapon",
+                                    "id": "combi-bolter"
+                                },
+                                {
+                                    "kind": "weapon",
+                                    "id": "power-axe"
+                                }
+                            ],
+                            "to": {
+                                "kind": "weapon",
+                                "id": "phoenix-power-spear"
+                            }
+                        }
+                    ],
+                    "effects": [
+                        {
+                            "kind": "trait",
+                            "add": ["Phoenix Warden Spear"]
+                        }
+                    ]
+                },
+                "combi-bolter-and-power-maul-to-phoenix-power-spear": {
+                    "id": "combi-bolter-and-power-maul-to-phoenix-power-spear",
+                    "name": "Combi-bolter and power maul to Phoenix power spear",
+                    "cost": {
+                        "points": 0
+                    },
+                    "swaps": [
+                        {
+                            "from": [
+                                {
+                                    "kind": "weapon",
+                                    "id": "combi-bolter"
+                                },
+                                {
+                                    "kind": "weapon",
+                                    "id": "power-maul"
+                                }
+                            ],
+                            "to": {
+                                "kind": "weapon",
+                                "id": "phoenix-power-spear"
+                            }
+                        }
+                    ],
+                    "effects": [
+                        {
+                            "kind": "trait",
+                            "add": ["Phoenix Warden Spear"]
+                        }
+                    ]
+                },
+                "combi-bolter-and-power-lance-to-phoenix-power-spear": {
+                    "id": "combi-bolter-and-power-lance-to-phoenix-power-spear",
+                    "name": "Combi-bolter and power lance to Phoenix power spear",
+                    "cost": {
+                        "points": 0
+                    },
+                    "swaps": [
+                        {
+                            "from": [
+                                {
+                                    "kind": "weapon",
+                                    "id": "combi-bolter"
+                                },
+                                {
+                                    "kind": "weapon",
+                                    "id": "power-lance"
+                                }
+                            ],
+                            "to": {
+                                "kind": "weapon",
+                                "id": "phoenix-power-spear"
+                            }
+                        }
+                    ],
+                    "effects": [
+                        {
+                            "kind": "trait",
+                            "add": ["Phoenix Warden Spear"]
+                        }
+                    ]
+                }
+            }
         }
     },
     "specialRules": {
@@ -2897,6 +3035,10 @@
                     "rule": {
                         "id": "skill-unmatched"
                     }
+                },
+                {
+                    "kind": "trait",
+                    "add": ["Phoenix Warden"]
                 }
             ]
         }
@@ -3067,6 +3209,20 @@
                     }
                 }
             ]
+        },
+        "emperors-children-phoenix-warden": {
+            "id": "emperors-children-phoenix-warden",
+            "name": "Phoenix Warden",
+            "selector": {
+                "traits": ["Emperor’s Children"],
+                "unitIds": ["centurion-in-tartaros-terminator-armour"]
+            },
+            "actions": [
+                {
+                    "kind": "addUpgrade",
+                    "upgradeId": "emperors-children-phoenix-warden"
+                }
+            ]
         }
     },
     "listRules": {
@@ -3079,6 +3235,15 @@
             "scope": "list",
             "max": 1,
             "message": "An Army may include no more than one Sun Killer Squad"
+        },
+        "phoenix-warden-spear": {
+            "kind": "expression",
+            "id": "phoenix-warden-spear",
+            "scope": "group",
+            "when": {
+                "if": "group.count(trait:phoenix-warden) <= group.count(trait:phoenix-warden-spear)",
+                "message": "A Phoenix Warden must have its combi-bolter and power weapon exchanged for its free Phoenix power spear"
+            }
         }
     },
     "addOptions": {

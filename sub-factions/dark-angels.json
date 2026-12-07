@@ -3236,6 +3236,166 @@
                     "equipmentRefs": ["artificia-kill-switch"]
                 }
             }
+        },
+        "dark-angels-paladin-greatsword": {
+            "id": "dark-angels-paladin-greatsword",
+            "name": "Paladin of the Hekatonystika",
+            "description": "A Paladin of the Hekatonystika must have its bolter exchanged for a Terranic greatsword for Free.",
+            "perModel": {
+                "type": "single"
+            },
+            "when": {
+                "if": "unit.is(trait:paladin-of-the-hekatonystika)",
+                "message": "Only with the Paladin of the Hekatonystika Prime Advantage"
+            },
+            "options": {
+                "bolter-to-terranic-greatsword": {
+                    "id": "bolter-to-terranic-greatsword",
+                    "name": "Bolter to Terranic greatsword",
+                    "cost": {
+                        "points": 0
+                    },
+                    "swaps": [
+                        {
+                            "from": {
+                                "kind": "weapon",
+                                "id": "bolter"
+                            },
+                            "to": {
+                                "kind": "weapon",
+                                "id": "terranic-greatsword"
+                            }
+                        }
+                    ],
+                    "effects": [
+                        {
+                            "kind": "trait",
+                            "add": ["Hekatonystika Greatsword"]
+                        }
+                    ]
+                }
+            },
+            "limitBy": [
+                {
+                    "kind": "weapon",
+                    "id": "bolter",
+                    "count": 1
+                }
+            ]
+        },
+        "dark-angels-paladin-greatsword-terminator": {
+            "id": "dark-angels-paladin-greatsword-terminator",
+            "name": "Paladin of the Hekatonystika",
+            "description": "A Centurion in Terminator Armour that is a Paladin of the Hekatonystika must have its power weapon exchanged for a Terranic greatsword for Free.",
+            "perModel": {
+                "type": "single"
+            },
+            "when": {
+                "if": "unit.is(trait:paladin-of-the-hekatonystika)",
+                "message": "Only with the Paladin of the Hekatonystika Prime Advantage"
+            },
+            "options": {
+                "power-sword-to-terranic-greatsword": {
+                    "id": "power-sword-to-terranic-greatsword",
+                    "name": "Power sword to Terranic greatsword",
+                    "cost": {
+                        "points": 0
+                    },
+                    "swaps": [
+                        {
+                            "from": {
+                                "kind": "weapon",
+                                "id": "power-sword"
+                            },
+                            "to": {
+                                "kind": "weapon",
+                                "id": "terranic-greatsword"
+                            }
+                        }
+                    ],
+                    "effects": [
+                        {
+                            "kind": "trait",
+                            "add": ["Hekatonystika Greatsword"]
+                        }
+                    ]
+                },
+                "power-axe-to-terranic-greatsword": {
+                    "id": "power-axe-to-terranic-greatsword",
+                    "name": "Power axe to Terranic greatsword",
+                    "cost": {
+                        "points": 0
+                    },
+                    "swaps": [
+                        {
+                            "from": {
+                                "kind": "weapon",
+                                "id": "power-axe"
+                            },
+                            "to": {
+                                "kind": "weapon",
+                                "id": "terranic-greatsword"
+                            }
+                        }
+                    ],
+                    "effects": [
+                        {
+                            "kind": "trait",
+                            "add": ["Hekatonystika Greatsword"]
+                        }
+                    ]
+                },
+                "power-maul-to-terranic-greatsword": {
+                    "id": "power-maul-to-terranic-greatsword",
+                    "name": "Power maul to Terranic greatsword",
+                    "cost": {
+                        "points": 0
+                    },
+                    "swaps": [
+                        {
+                            "from": {
+                                "kind": "weapon",
+                                "id": "power-maul"
+                            },
+                            "to": {
+                                "kind": "weapon",
+                                "id": "terranic-greatsword"
+                            }
+                        }
+                    ],
+                    "effects": [
+                        {
+                            "kind": "trait",
+                            "add": ["Hekatonystika Greatsword"]
+                        }
+                    ]
+                },
+                "power-lance-to-terranic-greatsword": {
+                    "id": "power-lance-to-terranic-greatsword",
+                    "name": "Power lance to Terranic greatsword",
+                    "cost": {
+                        "points": 0
+                    },
+                    "swaps": [
+                        {
+                            "from": {
+                                "kind": "weapon",
+                                "id": "power-lance"
+                            },
+                            "to": {
+                                "kind": "weapon",
+                                "id": "terranic-greatsword"
+                            }
+                        }
+                    ],
+                    "effects": [
+                        {
+                            "kind": "trait",
+                            "add": ["Hekatonystika Greatsword"]
+                        }
+                    ]
+                }
+            }
         }
     },
     "specialRules": {
@@ -3693,6 +3853,37 @@
                     "upgradeId": "dark-angels-artificia-kill-switch"
                 }
             ]
+        },
+        "dark-angels-paladin-greatsword": {
+            "id": "dark-angels-paladin-greatsword",
+            "name": "Paladin of the Hekatonystika",
+            "selector": {
+                "traits": ["Dark Angels"],
+                "unitIds": ["centurion", "centurion-with-jump-pack"]
+            },
+            "actions": [
+                {
+                    "kind": "addUpgrade",
+                    "upgradeId": "dark-angels-paladin-greatsword"
+                }
+            ]
+        },
+        "dark-angels-paladin-greatsword-terminator": {
+            "id": "dark-angels-paladin-greatsword-terminator",
+            "name": "Paladin of the Hekatonystika",
+            "selector": {
+                "traits": ["Dark Angels"],
+                "unitIds": [
+                    "centurion-in-terminator-armour",
+                    "centurion-in-tartaros-terminator-armour"
+                ]
+            },
+            "actions": [
+                {
+                    "kind": "addUpgrade",
+                    "upgradeId": "dark-angels-paladin-greatsword-terminator"
+                }
+            ]
         }
     },
     "overrides": [
@@ -3725,6 +3916,15 @@
             "scope": "list",
             "max": 1,
             "message": "An Army may include no more than one Excindio Battle-automata"
+        },
+        "paladin-of-the-hekatonystika-greatsword": {
+            "kind": "expression",
+            "id": "paladin-of-the-hekatonystika-greatsword",
+            "scope": "group",
+            "when": {
+                "if": "group.count(trait:paladin-of-the-hekatonystika) <= group.count(trait:hekatonystika-greatsword)",
+                "message": "A Paladin of the Hekatonystika must take its free Terranic greatsword: a Centurion exchanges its bolter, a Centurion in Terminator Armour its power weapon"
+            }
         }
     },
     "addOptions": {
