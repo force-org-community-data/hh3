@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Master Sergeant gives the Champion Sub-Type. One Sergeant Model of the Prime Unit splits off as “Sergeant (Master Sergeant)” with +1 Attacks, Weapon Skill and Leadership and the Champion Sub-Type, or +1 more Leadership if it is already a Champion (a `model` effect, as Petty Warlord uses). Before, every Sergeant Model gained the Characteristics and none gained Champion.
+
 ## 1.0.1
 
 - Officer of the Line (X) now unlocks X Auxiliary Detachments instead of one when its Model fills a Command Slot (Legion Centurions and the named Command characters with it, Solar Auxilia Tactical Command Sections, Mechanicum Magi, Custodes Prefects, Militia Command Troops). It did nothing, so each of those slots gave only one. A High Command Unit put in a Command Slot with Special Assignment still unlocks none.
