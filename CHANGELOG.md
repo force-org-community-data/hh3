@@ -15,6 +15,12 @@
 - Prime Conveyor is only offered to a Unit of a single Vehicle Model without the Super-heavy Sub-Type, as its rule says.
 - Aucteller (Questoris Familia) gives Precision (5+) to the Knight’s melee weapons, a special-rule effect with the `weapons` filter of validator 2.17.0. A weapon with a ranged and a melee profile, such as the Atrapos phasecutter, gains it on its melee profile only. Questoris Familia now defines the Precision rule. It was rule text only.
 - The validator dependency and `minValidatorVersion` move to 2.17.0, so the data needs an app that supports validator 2.17.0.
+- Legiones Astartes: every “exchange its X and Y for one pair of lightning claws” option takes both weapons. Before, the pair of lightning claws sat in the swap list for one weapon and left the other in place (a Tartaros Terminator kept its power weapon as well), or swapped one weapon only (Gorgon Terminators kept their combi-bolter).
+    - The claws are their own upgrade, as the Praetor’s are. On a single Model (the Praetor, Centurion, Delegatus and Warmonger in Terminator Armour, Optae, and each Sergeant or Champion) it takes the place of the upgrades holding both weapons. On a squad’s Models each pick swaps one of each weapon for one pair of lightning claws, so the rest of the squad keeps its gear; `replaces` there would take both upgrades away from every Model.
+    - Covers the Cataphractii, Tartaros and Indomitus Terminator Squads and Command Squads, the Centurion and Praetorian Command Squads (their bolt pistol goes too), the Terminator characters and Optae above, Lernaean Terminators (Alpha Legion), Atramentar Flay-clade (Night Lords), Sekhmet Terminator Cabal (Thousand Sons), Justaerin (Sons of Horus) and the Death’s Champion of the Dark Sons of Death (White Scars).
+    - Deathwing Companions (Dark Angels), Tyrant Siege Terminators (Iron Warriors), Reaver Attack and Aggressor Squads (Sons of Horus) and Gorgon Terminators (Iron Hands) keep their upgrade ids and now take the second weapon too.
+    - Veteran Assault Squad: the Assault Veterans’ claws took every Veteran’s bolt pistol and chainsword upgrades away, and the Sergeant’s named the Veterans’ upgrades instead of its own.
+- A pair of lightning claws picked in an army list saved before this change, on one of the options that moved, has to be picked again.
 
 ## 1.0.1
 
