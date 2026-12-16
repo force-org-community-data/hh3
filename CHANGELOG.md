@@ -9,6 +9,11 @@
     - Khârn the Bloody (World Eaters): Gorechild Reforged is not available with Angron in the Army.
     - Levy Troop (Imperialis Militia): bayonets need a Model with a militia rifle.
     - Command Troop (Imperialis Militia): one Bodyguard or Grenadier Bodyguard, not one of each, may have a Militia Special Weapon, a militia standard or a militia vox.
+- Ætos Dios (Imperial Fists): new Lord of War, 700 points. It needs Rogal Dorn in the Army, and a Loyalist Army.
+- The Warsmith in Artificer Armour unlocks The Hammer of Olympia (Iron Warriors), and the Iron Father in Artificer Armour the Medusan Vanguard (Iron Hands), as their datasheets say. Only the Warsmith and Iron Father themselves, or the Primarch, did.
+- Armiger Moirax (Mechanicum Taghmata) always has its weapons: two from its list, or the paired Gyges siege claws, starting with two Gyges siege claws and irad-cleansers. It could be left with none, or take both. It works as the Questoris Familia one does. In a list saved before this change, check its weapons: a second weapon has to be picked again.
+- Secutarii Cohort (Legio Titanicus): taking galvanic casters replaces the Shield Trait with Smokescreen.
+- Magisterium vexilla (Legio Custodes) has its current rule. The text was from the previous edition.
 - Limits “for every five Models” that were too low: two heavy chainaxes per five Models in an Assault Squad, and two heavy chainaxes or heavy chainswords per five in a Veteran Assault Squad (both allowed one); one weapon per five Models, not one per Unit, for the Dominator Cohort (Iron Warriors), both Grey Slayer Pack options (Space Wolves) and the Nemesis Destroyer Squad (Ultramarines).
 - Master Sergeant gives the Champion Sub-Type. One Sergeant Model of the Prime Unit splits off as “Sergeant (Master Sergeant)” with +1 Attacks, Weapon Skill and Leadership and the Champion Sub-Type, or +1 more Leadership if it is already a Champion (a `model` effect, as Petty Warlord uses). Before, every Sergeant Model gained the Characteristics and none gained Champion.
 - Combat Veterans gives +1 Leadership as well as Cool, Intelligence and Willpower, each to a maximum of 10. It gave no Leadership and had no maximum.

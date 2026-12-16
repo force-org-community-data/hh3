@@ -8,6 +8,122 @@
         "versions": ">=1.0.0 <2.0.0"
     },
     "units": {
+        "aetos-dios": {
+            "id": "aetos-dios",
+            "name": "Ætos Dios",
+            "role": "lord-of-war",
+            "type": "vehicle",
+            "cost": {
+                "points": 700
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "aetos-dios",
+                    "name": "Ætos Dios",
+                    "template": "vehicle",
+                    "stats": {
+                        "m": "18",
+                        "bs": "4",
+                        "front": "13",
+                        "side": "13",
+                        "rear": "13",
+                        "hp": "18",
+                        "transport-capacity": "32"
+                    },
+                    "tags": ["Unique", "Transport", "Super-heavy", "Flyer"],
+                    "specialRules": [
+                        {
+                            "id": "thunderhawk-transport-bay"
+                        },
+                        {
+                            "id": "void-shields",
+                            "value": "1"
+                        },
+                        {
+                            "id": "aetos-praetoria"
+                        }
+                    ]
+                }
+            ],
+            "traits": ["Loyalist", "Imperial Fists", "Smokescreen"],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "turbo-laser-destructor",
+                    "note": "Centreline Mounted"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "twin-heavy-bolter",
+                    "note": "Turret Mounted"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "twin-heavy-bolter",
+                    "note": "Turret Mounted"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "twin-heavy-bolter",
+                    "note": "Sponson Mounted"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "twin-heavy-bolter",
+                    "note": "Sponson Mounted"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "lascannon",
+                    "note": "Hull (Front) Mounted"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "lascannon",
+                    "note": "Hull (Front) Mounted"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "hellstrike-missile",
+                    "note": "Centreline Mounted"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "hellstrike-missile",
+                    "note": "Centreline Mounted"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "hellstrike-missile",
+                    "note": "Centreline Mounted"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "hellstrike-missile",
+                    "note": "Centreline Mounted"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "hellstrike-missile",
+                    "note": "Centreline Mounted"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "hellstrike-missile",
+                    "note": "Centreline Mounted"
+                }
+            ],
+            "limit": {
+                "max": 1,
+                "scope": "list",
+                "message": "Unique"
+            },
+            "when": {
+                "if": "choice(allegiance) == loyalist and list.count(unit:rogal-dorn) >= 1",
+                "message": "Loyalist units only, and only with Rogal Dorn in the Army"
+            }
+        },
         "alexis-polux": {
             "id": "alexis-polux",
             "name": "Alexis Polux",
@@ -2480,6 +2596,11 @@
             "id": "fire-discipline",
             "name": "Fire Discipline",
             "text": "All Models with the Imperial Fists Trait (excluding Models with the Vehicle Type) are subject to the following Special Rule: Imperial Fists gain a bonus of +1 when making Hit Tests with multiple bolt and auto Weapons. When making a Shooting Attack for a Unit that only includes Models with this Special Rule, add +1 to the result of Hit Tests made for attacks in any Fire Groups that include more than five Dice or attacks and that have the Bolt or Auto Trait."
+        },
+        "aetos-praetoria": {
+            "id": "aetos-praetoria",
+            "name": "Ætos Praetoria",
+            "text": "The Ætos Dios may only be included in an Army that also includes Rogal Dorn. If the Ætos Dios is included in an army in this way, Rogal Dorn must begin the battle Embarked upon it."
         }
     },
     "groups": {
