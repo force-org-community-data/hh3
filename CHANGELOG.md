@@ -3,6 +3,13 @@
 ## Unreleased
 
 - Insidious Corruption (Journal Tactica: The Battle for the Signus Cluster – Assault on Kol): a Traitor Praetor, Praetor with Jump Pack, or Praetor in Cataphractii, Tartaros or Saturnine Terminator Armour may take the Malefic Sub-Type for +20 Points. The Outrider and Scimitar Jetbike Praetors are not on its list. The rest of that book is not in the data yet.
+- Options a datasheet rules out are no longer offered:
+    - Praetor with Jump Pack: no cyber-familiar. Centurion with Jump Pack: no vexilla or cyber-familiar.
+    - Centurion in Saturnine Terminator Armour: the particle shredder and plasma blaster need its Saturnine disruption fist.
+    - Khârn the Bloody (World Eaters): Gorechild Reforged is not available with Angron in the Army.
+    - Levy Troop (Imperialis Militia): bayonets need a Model with a militia rifle.
+    - Command Troop (Imperialis Militia): one Bodyguard or Grenadier Bodyguard, not one of each, may have a Militia Special Weapon, a militia standard or a militia vox.
+- Limits “for every five Models” that were too low: two heavy chainaxes per five Models in an Assault Squad, and two heavy chainaxes or heavy chainswords per five in a Veteran Assault Squad (both allowed one); one weapon per five Models, not one per Unit, for the Dominator Cohort (Iron Warriors), both Grey Slayer Pack options (Space Wolves) and the Nemesis Destroyer Squad (Ultramarines).
 - Master Sergeant gives the Champion Sub-Type. One Sergeant Model of the Prime Unit splits off as “Sergeant (Master Sergeant)” with +1 Attacks, Weapon Skill and Leadership and the Champion Sub-Type, or +1 more Leadership if it is already a Champion (a `model` effect, as Petty Warlord uses). Before, every Sergeant Model gained the Characteristics and none gained Champion.
 - Combat Veterans gives +1 Leadership as well as Cool, Intelligence and Willpower, each to a maximum of 10. It gave no Leadership and had no maximum.
 - Paragon of Battle gives its +1 Attacks, Weapon Skill and Ballistic Skill to one Model with the Command Sub-Type, which splits off as “(Paragon of Battle)”, instead of to every Model in the Unit (a Tactical Command Section’s Companions gained it too). It is offered to any Prime Unit with a Command Model, as its rule says, not only to Units in Command Slots.

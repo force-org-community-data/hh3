@@ -1069,7 +1069,8 @@
                     "description": "For every five Models in this Unit, two Assault Legionaries in this Unit may have their chainsword and bolt pistol, or their combat shield and chainsword, ex...",
                     "perModel": {
                         "type": "one-in-x",
-                        "everyX": 5
+                        "everyX": 5,
+                        "count": 2
                     },
                     "options": {
                         "heavy-chainaxe": {
@@ -3684,7 +3685,17 @@
                         }
                     },
                     "default": "none",
-                    "profileId": "saturnine-centurion"
+                    "profileId": "saturnine-centurion",
+                    "restrictions": {
+                        "exclusions": [],
+                        "required": [
+                            {
+                                "kind": "weapon",
+                                "id": "saturnine-disruption-fist"
+                            }
+                        ],
+                        "requiredAnd": true
+                    }
                 }
             },
             "traits": ["Legiones Astartes"]
@@ -4201,7 +4212,7 @@
                 "option-6": {
                     "id": "option-6",
                     "name": "Vexilla",
-                    "description": "This Centurion may have one vexilla selected for it*.",
+                    "description": "This Centurion may have one vexilla selected for it.",
                     "perModel": {
                         "type": "single"
                     },
@@ -4221,7 +4232,7 @@
                 "option-7": {
                     "id": "option-7",
                     "name": "Cyber-familiar",
-                    "description": "This Centurion may have one cyber-familiar selected for it*.",
+                    "description": "This Centurion may have one cyber-familiar selected for it.",
                     "perModel": {
                         "type": "single"
                     },
@@ -4450,46 +4461,6 @@
                         ],
                         "requiredAnd": true
                     },
-                    "profileId": "centurion-with-jump-pack"
-                },
-                "option-6": {
-                    "id": "option-6",
-                    "name": "Vexilla",
-                    "description": "This Centurion may have one vexilla selected for it*.",
-                    "perModel": {
-                        "type": "single"
-                    },
-                    "options": {
-                        "vexilla": {
-                            "id": "vexilla",
-                            "name": "vexilla",
-                            "cost": {
-                                "points": 10
-                            },
-                            "equipmentRefs": ["vexilla"]
-                        }
-                    },
-                    "multiSelect": true,
-                    "profileId": "centurion-with-jump-pack"
-                },
-                "option-7": {
-                    "id": "option-7",
-                    "name": "Cyber-familiar",
-                    "description": "This Centurion may have one cyber-familiar selected for it*.",
-                    "perModel": {
-                        "type": "single"
-                    },
-                    "options": {
-                        "cyber-familiar": {
-                            "id": "cyber-familiar",
-                            "name": "cyber-familiar",
-                            "cost": {
-                                "points": 10
-                            },
-                            "equipmentRefs": ["cyber-familiar"]
-                        }
-                    },
-                    "multiSelect": true,
                     "profileId": "centurion-with-jump-pack"
                 }
             },
@@ -20924,7 +20895,7 @@
                 "option-6": {
                     "id": "option-6",
                     "name": "Cyber-familiar",
-                    "description": "This Praetor may have one cyber-familiar selected for it*.",
+                    "description": "This Praetor may have one cyber-familiar selected for it.",
                     "perModel": {
                         "type": "single"
                     },
@@ -21211,26 +21182,6 @@
                         ],
                         "requiredAnd": true
                     },
-                    "profileId": "praetor-with-jump-pack"
-                },
-                "option-6": {
-                    "id": "option-6",
-                    "name": "Cyber-familiar",
-                    "description": "This Praetor may have one cyber-familiar selected for it*.",
-                    "perModel": {
-                        "type": "single"
-                    },
-                    "options": {
-                        "cyber-familiar": {
-                            "id": "cyber-familiar",
-                            "name": "cyber-familiar",
-                            "cost": {
-                                "points": 10
-                            },
-                            "equipmentRefs": ["cyber-familiar"]
-                        }
-                    },
-                    "multiSelect": true,
                     "profileId": "praetor-with-jump-pack"
                 },
                 "insidious-corruption": {
@@ -30913,7 +30864,8 @@
                     "description": "For every five Models in this Unit, two Assault Veterans in this Unit may have their chainsword exchanged for one of the following:",
                     "perModel": {
                         "type": "one-in-x",
-                        "everyX": 5
+                        "everyX": 5,
+                        "count": 2
                     },
                     "options": {
                         "none": {
