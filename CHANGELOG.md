@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Upgrades are named after the role they play on the Model, not their default option or the wargear they replace: “Main weapon”, “Pistol”, “Melee weapon”, “Special weapon”, “Turret weapon” and so on, instead of “Bolter”, “Bolt pistol” or “Legion Pistols”. 1,236 of the 1,665 upgrades on Units have a new name.
+    - An exchange with one option says what it replaces: “Replace pistol”, or “Replace both weapons” for a pair of lightning claws. An upgrade that adds one item keeps the item’s name.
+    - The name no longer says which Model it is for (“Sgt”, “Champion”), as upgrades are listed under their Model.
+    - Upgrade and option ids are the same, so saved army lists are not affected.
 - Insidious Corruption (Journal Tactica: The Battle for the Signus Cluster – Assault on Kol): a Traitor Praetor, Praetor with Jump Pack, or Praetor in Cataphractii, Tartaros or Saturnine Terminator Armour may take the Malefic Sub-Type for +20 Points. The Outrider and Scimitar Jetbike Praetors are not on its list. The rest of that book is not in the data yet.
 - Options a datasheet rules out are no longer offered:
     - Praetor with Jump Pack: no cyber-familiar. Centurion with Jump Pack: no vexilla or cyber-familiar.
