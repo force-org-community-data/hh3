@@ -13,6 +13,10 @@
     - Khârn the Bloody (World Eaters): Gorechild Reforged is not available with Angron in the Army.
     - Levy Troop (Imperialis Militia): bayonets need a Model with a militia rifle.
     - Command Troop (Imperialis Militia): one Bodyguard or Grenadier Bodyguard, not one of each, may have a Militia Special Weapon, a militia standard or a militia vox.
+- Exchanges that left wargear behind now take all of it:
+    - Assault Squad: a heavy chainaxe or heavy chainsword takes the chainsword and the bolt pistol, or the combat shield and chainsword. The bolt pistol or shield was kept.
+    - Crimson Paladins (Blood Angels): the Crimson Exemplar’s Perdition weapon takes its power sword and Coriolis pattern power shield. The shield was kept.
+- Centurion in Saturnine Terminator Armour and Saturnine Terminator Squad: a Saturnine disruption fist can be exchanged for a twin heavy disintegrator (+10 Points), which was missing, and the plasma bombard’s exchange for one is listed once instead of twice. A list saved with the second copy has to pick the twin heavy disintegrator again, under “Main weapon”.
 - Ætos Dios (Imperial Fists): new Lord of War, 700 points. It needs Rogal Dorn in the Army, and a Loyalist Army.
 - The Warsmith in Artificer Armour unlocks The Hammer of Olympia (Iron Warriors), and the Iron Father in Artificer Armour the Medusan Vanguard (Iron Hands), as their datasheets say. Only the Warsmith and Iron Father themselves, or the Primarch, did.
 - Armiger Moirax (Mechanicum Taghmata) always has its weapons: two from its list, or the paired Gyges siege claws, starting with two Gyges siege claws and irad-cleansers. It could be left with none, or take both. It works as the Questoris Familia one does. In a list saved before this change, check its weapons: a second weapon has to be picked again.
