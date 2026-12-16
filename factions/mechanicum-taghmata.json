@@ -1293,18 +1293,49 @@
                 }
             ],
             "upgrades": {
+                "option-2": {
+                    "id": "option-2",
+                    "name": "Weapon loadout",
+                    "description": "This Model must have one of the following options selected for it: two options from the following list, or paired Gyges siege claws and two irad-cleansers.",
+                    "perModel": {
+                        "type": "single"
+                    },
+                    "options": {
+                        "choose-weapons": {
+                            "id": "choose-weapons",
+                            "name": "Two weapons",
+                            "cost": {
+                                "points": 0
+                            }
+                        },
+                        "paired-gyges-siege-claws-and-two-irad-cleansers": {
+                            "id": "paired-gyges-siege-claws-and-two-irad-cleansers",
+                            "name": "Paired Gyges siege claws and two irad-cleansers",
+                            "cost": {
+                                "points": 10
+                            },
+                            "weaponRefs": [
+                                "paired-gyges-siege-claws",
+                                "irad-cleanser",
+                                "irad-cleanser"
+                            ]
+                        }
+                    },
+                    "default": "choose-weapons",
+                    "profileId": "armiger-moirax",
+                    "replaces": ["option-1", "second-weapon"]
+                },
                 "option-1": {
                     "id": "option-1",
-                    "name": "Weapon options",
-                    "description": "Two options from the following list:",
+                    "name": "First weapon",
+                    "description": "This Model must have one of the following options selected for it: two options from the following list, or paired Gyges siege claws and two irad-cleansers.",
                     "perModel": {
-                        "type": "multiple",
-                        "max": 2
+                        "type": "single"
                     },
                     "options": {
                         "gyges-siege-claw-and-one-irad-cleanser": {
                             "id": "gyges-siege-claw-and-one-irad-cleanser",
-                            "name": "Gyges siege claw and one irad-cleanser",
+                            "name": "Gyges siege claw and irad-cleanser",
                             "cost": {
                                 "points": 0
                             },
@@ -1343,31 +1374,60 @@
                             "weaponRefs": ["moirax-conversion-beamer"]
                         }
                     },
-                    "profileId": "armiger-moirax"
+                    "profileId": "armiger-moirax",
+                    "default": "gyges-siege-claw-and-one-irad-cleanser"
                 },
-                "option-2": {
-                    "id": "option-2",
-                    "name": "Paired Gyges siege claws and two irad-cleansers",
-                    "description": "Paired Gyges siege claws and two irad-cleansers.",
+                "second-weapon": {
+                    "id": "second-weapon",
+                    "name": "Second weapon",
+                    "description": "This Model must have one of the following options selected for it: two options from the following list, or paired Gyges siege claws and two irad-cleansers.",
                     "perModel": {
                         "type": "single"
                     },
                     "options": {
-                        "paired-gyges-siege-claws-and-two-irad-cleansers": {
-                            "id": "paired-gyges-siege-claws-and-two-irad-cleansers",
-                            "name": "Paired Gyges siege claws and two irad-cleansers",
+                        "gyges-siege-claw-and-one-irad-cleanser": {
+                            "id": "gyges-siege-claw-and-one-irad-cleanser",
+                            "name": "Gyges siege claw and irad-cleanser",
                             "cost": {
-                                "points": 10
+                                "points": 0
                             },
-                            "weaponRefs": [
-                                "paired-gyges-siege-claws",
-                                "irad-cleanser",
-                                "irad-cleanser"
-                            ]
+                            "weaponRefs": ["gyges-siege-claw", "irad-cleanser"]
+                        },
+                        "volkite-veuglaire": {
+                            "id": "volkite-veuglaire",
+                            "name": "Volkite veuglaire",
+                            "cost": {
+                                "points": 0
+                            },
+                            "weaponRefs": ["volkite-veuglaire"]
+                        },
+                        "lightning-lock": {
+                            "id": "lightning-lock",
+                            "name": "Lightning lock",
+                            "cost": {
+                                "points": 5
+                            },
+                            "weaponRefs": ["lightning-lock"]
+                        },
+                        "graviton-pulsar": {
+                            "id": "graviton-pulsar",
+                            "name": "Graviton pulsar",
+                            "cost": {
+                                "points": 15
+                            },
+                            "weaponRefs": ["graviton-pulsar"]
+                        },
+                        "moirax-conversion-beamer": {
+                            "id": "moirax-conversion-beamer",
+                            "name": "Moirax conversion beamer",
+                            "cost": {
+                                "points": 20
+                            },
+                            "weaponRefs": ["moirax-conversion-beamer"]
                         }
                     },
-                    "multiSelect": true,
-                    "profileId": "armiger-moirax"
+                    "profileId": "armiger-moirax",
+                    "default": "gyges-siege-claw-and-one-irad-cleanser"
                 },
                 "arcana": {
                     "id": "arcana",
@@ -11174,11 +11234,31 @@
                         {
                             "kind": "stat",
                             "changes": [
-                                { "stat": "ld", "op": "add", "value": 4 },
-                                { "stat": "in", "op": "add", "value": 4 },
-                                { "stat": "wp", "op": "add", "value": 4 },
-                                { "stat": "i", "op": "add", "value": 1 },
-                                { "stat": "ws", "op": "add", "value": 1 }
+                                {
+                                    "stat": "ld",
+                                    "op": "add",
+                                    "value": 4
+                                },
+                                {
+                                    "stat": "in",
+                                    "op": "add",
+                                    "value": 4
+                                },
+                                {
+                                    "stat": "wp",
+                                    "op": "add",
+                                    "value": 4
+                                },
+                                {
+                                    "stat": "i",
+                                    "op": "add",
+                                    "value": 1
+                                },
+                                {
+                                    "stat": "ws",
+                                    "op": "add",
+                                    "value": 1
+                                }
                             ]
                         },
                         {
