@@ -1,7 +1,7 @@
 # Adding a faction
 
 1. **Create the file.** Add `factions/<faction-id>.json`, using an existing faction such as `factions/solar-auxilia.json` as a model. The faction id is a slug (`[a-z0-9]+(-[a-z0-9]+)*`) and must equal the file's `id`.
-2. **Point it at the game.** `game` holds the game's `id` and a version range, for example `{ "id": "hh3", "versions": ">=1.0.0 <2.0.0" }`, matching `game.json`.
+2. **Point it at the game.** `game` holds the game's `id` and a version range, for example `{ "id": "hh3", "versions": ">=2.0.0 <3.0.0" }`, matching `game.json`.
 3. **Add records.** `units`, `weapons`, `equipment`, `upgrades`, `specialRules`, `groups`. Every record's `id` equals the key it sits under. Roles, unit types, stat templates and resources must be declared in `game.json` first; factions only refer to them.
 4. **Check references.** A unit's `role`, `type`, `profiles[].template`, and the weapons and equipment it names must all exist. The validator reports dangling references.
 5. **List the file.** Add its path to `factions` in `forceorg.json`. A file that isn't listed isn't loaded.

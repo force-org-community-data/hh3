@@ -28,7 +28,7 @@ The app follows the `v1` tag by default, and players can pin a release tag inste
 2. Add an entry to [CHANGELOG.md](CHANGELOG.md), commit, and merge to `main`.
 3. Tagging is automatic: once `Validate data` passes on `main`, the [Release tags](.github/workflows/release-tags.yml) workflow tags the merged commit `vX.Y.Z` from `game.json` and moves the major tag (for example `v1`). If `vX.Y.Z` already exists it does nothing, so merges that don't bump the version add no tags. Don't push version tags by hand.
 
-`version` in `game.json` is the source of truth: `package.json` and `package-lock.json` always equal it, and `npm run validate` (so CI) fails when they differ. Faction files match `game.json` with their `game.versions` range (currently `>=1.0.0 <2.0.0`), so a **major** bump also means updating that range in every faction and sub-faction file.
+`version` in `game.json` is the source of truth: `package.json` and `package-lock.json` always equal it, and `npm run validate` (so CI) fails when they differ. Faction files match `game.json` with their `game.versions` range (currently `>=2.0.0 <3.0.0`), so a **major** bump also means updating that range in every faction and sub-faction file.
 
 ## Recommended branch protection (maintainers)
 
