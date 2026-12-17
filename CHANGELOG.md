@@ -5,6 +5,7 @@
 - Rapier Battery (Legiones Astartes) and Rapier Section (Solar Auxilia): the “Main weapon” of each Rapier Carrier starts on its Gravis heavy bolter battery or Gravis multi-laser array instead of “None”, and every Carrier in the Unit may exchange it, as the datasheet says. Only one Carrier could, and the others kept the starting weapon. The other options keep their ids; a list saved with “None” picked shows it as no longer offered until it is removed.
 - Rapier Battery: each Rapier Crew is two Legionaries and one Rapier Carrier, as the datasheet says. It had one Legionary.
 - Rapier Battery and Rapier Section: the bolter, bolt pistol, lasrifle and grenades are on the crew, and the main weapon on the Rapier Carrier only. Each Model had all of them.
+- Inductii Squads (every Legion) can no longer take a Prime Advantage, as their Inductii rule says. They could take Master Sergeant, Combat Veterans, Logistical Benefit, Clade Operative, Cult Operative, True Believers, Petty Warlord (Oath of Moment: In Disgrace all are Equal) and their Legion's Prime Advantage where it was open to Troops (Revenants, The Unfavoured, Wraiths, Duty Before Death, Telekine Shift, The Sagyar Mazan, Zealous Assault). An Inductii Squad may still fill a Prime slot. A list saved with a Prime Advantage on one shows it as no longer offered until it is removed.
 
 ## 2.0.0
 
