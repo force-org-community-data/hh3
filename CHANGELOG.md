@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- New army lists start at a 3,000 point limit. The data set no limit, so the app offered its own default. Saved lists keep theirs.
 - Rapier Battery (Legiones Astartes) and Rapier Section (Solar Auxilia): the “Main weapon” of each Rapier Carrier starts on its Gravis heavy bolter battery or Gravis multi-laser array instead of “None”, and every Carrier in the Unit may exchange it, as the datasheet says. Only one Carrier could, and the others kept the starting weapon. The other options keep their ids; a list saved with “None” picked shows it as no longer offered until it is removed.
 - Rapier Battery: each Rapier Crew is two Legionaries and one Rapier Carrier, as the datasheet says. It had one Legionary.
 - Rapier Battery and Rapier Section: the bolter, bolt pistol, lasrifle and grenades are on the crew, and the main weapon on the Rapier Carrier only. Each Model had all of them.
