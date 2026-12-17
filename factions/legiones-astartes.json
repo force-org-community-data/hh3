@@ -23342,7 +23342,7 @@
             "cost": {
                 "points": 40
             },
-            "modelCount": 2,
+            "modelCount": 3,
             "profiles": [
                 {
                     "id": "legionary",
@@ -23420,7 +23420,7 @@
                     "id": "rapier-crew",
                     "name": "Rapier Crew",
                     "profiles": {
-                        "legionary": 1,
+                        "legionary": 2,
                         "rapier-carrier": 1
                     },
                     "min": 1,
@@ -23439,21 +23439,9 @@
                 },
                 {
                     "kind": "weapon",
-                    "id": "bolter",
-                    "perModel": true,
-                    "profileId": "rapier-carrier"
-                },
-                {
-                    "kind": "weapon",
                     "id": "bolt-pistol",
                     "perModel": true,
                     "profileId": "legionary"
-                },
-                {
-                    "kind": "weapon",
-                    "id": "bolt-pistol",
-                    "perModel": true,
-                    "profileId": "rapier-carrier"
                 },
                 {
                     "kind": "equipment",
@@ -23462,34 +23450,10 @@
                     "profileId": "legionary"
                 },
                 {
-                    "kind": "equipment",
-                    "id": "frag-grenades",
-                    "perModel": true,
-                    "profileId": "rapier-carrier"
-                },
-                {
                     "kind": "weapon",
                     "id": "krak-grenades",
                     "perModel": true,
                     "profileId": "legionary"
-                },
-                {
-                    "kind": "weapon",
-                    "id": "krak-grenades",
-                    "perModel": true,
-                    "profileId": "rapier-carrier"
-                },
-                {
-                    "kind": "weapon",
-                    "id": "gravis-heavy-bolter-battery",
-                    "perModel": true,
-                    "profileId": "legionary"
-                },
-                {
-                    "kind": "weapon",
-                    "id": "gravis-heavy-bolter-battery",
-                    "perModel": true,
-                    "profileId": "rapier-carrier"
                 }
             ],
             "upgrades": {
@@ -23498,15 +23462,16 @@
                     "name": "Main weapon",
                     "description": "Each Rapier Carrier in this Unit may have its Gravis heavy bolter battery exchanged for one of the following:",
                     "perModel": {
-                        "type": "single"
+                        "type": "some"
                     },
                     "options": {
-                        "none": {
-                            "id": "none",
-                            "name": "None",
+                        "gravis-heavy-bolter-battery": {
+                            "id": "gravis-heavy-bolter-battery",
+                            "name": "Gravis heavy bolter battery",
                             "cost": {
                                 "points": 0
-                            }
+                            },
+                            "weaponRefs": ["gravis-heavy-bolter-battery"]
                         },
                         "laser-destroyer": {
                             "id": "laser-destroyer",
@@ -23514,18 +23479,7 @@
                             "cost": {
                                 "points": 25
                             },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "gravis-heavy-bolter-battery"
-                                    },
-                                    "to": {
-                                        "kind": "weapon",
-                                        "id": "laser-destroyer"
-                                    }
-                                }
-                            ]
+                            "weaponRefs": ["laser-destroyer"]
                         },
                         "graviton-cannon": {
                             "id": "graviton-cannon",
@@ -23533,18 +23487,7 @@
                             "cost": {
                                 "points": 20
                             },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "gravis-heavy-bolter-battery"
-                                    },
-                                    "to": {
-                                        "kind": "weapon",
-                                        "id": "graviton-cannon"
-                                    }
-                                }
-                            ]
+                            "weaponRefs": ["graviton-cannon"]
                         },
                         "quad-launcher": {
                             "id": "quad-launcher",
@@ -23552,22 +23495,11 @@
                             "cost": {
                                 "points": 20
                             },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "gravis-heavy-bolter-battery"
-                                    },
-                                    "to": {
-                                        "kind": "weapon",
-                                        "id": "quad-launcher"
-                                    }
-                                }
-                            ]
+                            "weaponRefs": ["quad-launcher"]
                         }
                     },
                     "profileId": "rapier-carrier",
-                    "default": "none"
+                    "default": "gravis-heavy-bolter-battery"
                 },
                 "option-2": {
                     "id": "option-2",

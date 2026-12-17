@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Rapier Battery (Legiones Astartes) and Rapier Section (Solar Auxilia): the “Main weapon” of each Rapier Carrier starts on its Gravis heavy bolter battery or Gravis multi-laser array instead of “None”, and every Carrier in the Unit may exchange it, as the datasheet says. Only one Carrier could, and the others kept the starting weapon. The other options keep their ids; a list saved with “None” picked shows it as no longer offered until it is removed.
+- Rapier Battery: each Rapier Crew is two Legionaries and one Rapier Carrier, as the datasheet says. It had one Legionary.
+- Rapier Battery and Rapier Section: the bolter, bolt pistol, lasrifle and grenades are on the crew, and the main weapon on the Rapier Carrier only. Each Model had all of them.
+
 ## 2.0.0
 
 - Upgrades are named after the role they play on the Model, not their default option or the wargear they replace: “Main weapon”, “Pistol”, “Melee weapon”, “Special weapon”, “Turret weapon” and so on, instead of “Bolter”, “Bolt pistol” or “Legion Pistols”. 1,236 of the 1,665 upgrades on Units have a new name.
