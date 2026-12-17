@@ -6248,26 +6248,8 @@
                     "profileId": "rapier-gunner"
                 },
                 {
-                    "kind": "weapon",
-                    "id": "lasrifle",
-                    "perModel": true,
-                    "profileId": "rapier-carrier"
-                },
-                {
                     "kind": "equipment",
                     "id": "frag-grenades",
-                    "perModel": true,
-                    "profileId": "rapier-gunner"
-                },
-                {
-                    "kind": "equipment",
-                    "id": "frag-grenades",
-                    "perModel": true,
-                    "profileId": "rapier-carrier"
-                },
-                {
-                    "kind": "weapon",
-                    "id": "krak-grenades",
                     "perModel": true,
                     "profileId": "rapier-gunner"
                 },
@@ -6275,19 +6257,7 @@
                     "kind": "weapon",
                     "id": "krak-grenades",
                     "perModel": true,
-                    "profileId": "rapier-carrier"
-                },
-                {
-                    "kind": "weapon",
-                    "id": "gravis-multi-laser-array",
-                    "perModel": true,
                     "profileId": "rapier-gunner"
-                },
-                {
-                    "kind": "weapon",
-                    "id": "gravis-multi-laser-array",
-                    "perModel": true,
-                    "profileId": "rapier-carrier"
                 }
             ],
             "upgrades": {
@@ -6296,15 +6266,16 @@
                     "name": "Main weapon",
                     "description": "Each Rapier Carrier in this Unit may have its Gravis multi-laser array exchanged for one of the following:",
                     "perModel": {
-                        "type": "single"
+                        "type": "some"
                     },
                     "options": {
-                        "none": {
-                            "id": "none",
-                            "name": "None",
+                        "gravis-multi-laser-array": {
+                            "id": "gravis-multi-laser-array",
+                            "name": "Gravis multi-laser array",
                             "cost": {
                                 "points": 0
-                            }
+                            },
+                            "weaponRefs": ["gravis-multi-laser-array"]
                         },
                         "gravis-heavy-bolter-battery": {
                             "id": "gravis-heavy-bolter-battery",
@@ -6312,18 +6283,7 @@
                             "cost": {
                                 "points": 5
                             },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "gravis-multi-laser-array"
-                                    },
-                                    "to": {
-                                        "kind": "weapon",
-                                        "id": "gravis-heavy-bolter-battery"
-                                    }
-                                }
-                            ]
+                            "weaponRefs": ["gravis-heavy-bolter-battery"]
                         },
                         "laser-destroyer": {
                             "id": "laser-destroyer",
@@ -6331,18 +6291,7 @@
                             "cost": {
                                 "points": 25
                             },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "gravis-multi-laser-array"
-                                    },
-                                    "to": {
-                                        "kind": "weapon",
-                                        "id": "laser-destroyer"
-                                    }
-                                }
-                            ]
+                            "weaponRefs": ["laser-destroyer"]
                         },
                         "quad-launcher": {
                             "id": "quad-launcher",
@@ -6350,22 +6299,11 @@
                             "cost": {
                                 "points": 20
                             },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "gravis-multi-laser-array"
-                                    },
-                                    "to": {
-                                        "kind": "weapon",
-                                        "id": "quad-launcher"
-                                    }
-                                }
-                            ]
+                            "weaponRefs": ["quad-launcher"]
                         }
                     },
                     "profileId": "rapier-carrier",
-                    "default": "none"
+                    "default": "gravis-multi-laser-array"
                 }
             }
         },
