@@ -2980,7 +2980,11 @@
                 {
                     "roles": ["fast-attack"]
                 }
-            ]
+            ],
+            "when": {
+                "if": "not contingent.is(subfaction:legiones-hereticus)",
+                "message": "Not with the Legiones Hereticus Rite of War"
+            }
         },
         "brotherhood-of-the-phoenix": {
             "id": "brotherhood-of-the-phoenix",
@@ -3014,8 +3018,8 @@
             ],
             "requirementText": "Must include Fulgrim Transfigured",
             "when": {
-                "if": "list.limit(points) >= 3000",
-                "message": "3,000 points or more"
+                "if": "list.limit(points) >= 3000 and contingent.is(subfaction:legiones-hereticus)",
+                "message": "Legiones Hereticus Rite of War only, at 3,000 points or more"
             }
         }
     },
