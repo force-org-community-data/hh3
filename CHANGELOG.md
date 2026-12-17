@@ -13,6 +13,9 @@
     - Khârn the Bloody (World Eaters): Gorechild Reforged is not available with Angron in the Army.
     - Levy Troop (Imperialis Militia): bayonets need a Model with a militia rifle.
     - Command Troop (Imperialis Militia): one Bodyguard or Grenadier Bodyguard, not one of each, may have a Militia Special Weapon, a militia standard or a militia vox.
+- Vehicle equipment and other one-Model choices whose rule says “one of each of the following” or “any of the following” take several items at once, as the rule allows: every Legion, Solar Auxilia and Mechanicum vehicle with hunter-killer missiles, searchlights, dozer blades or flare shields, the Magi's wargear, Solar Auxilia Sergeants' bayonet and blast-charger, and a few characters' wargear. Each was one choice of the list. 62 upgrades.
+    - The Dracosan's hunter-killer missiles are their own choice of up to two, as the rule says. They were one missile.
+    - Those upgrades no longer have a “None” option. A list saved with “None” picked shows it as no longer offered until it is removed.
 - World Eaters and Emperor’s Children detachments follow their Rite of War, as the Legion's pages list them:
     - World Eaters: Berserker Cadre only without the Legiones Hereticus Rite of War, Sons of Bodt and the Butcher-Surgeon Prime Advantage only with it.
     - Emperor’s Children: Primacy Wing only without the Legiones Hereticus Rite of War, Brotherhood of the Phoenix only with it (and at 3,000 points or more, as before).
