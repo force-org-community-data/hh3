@@ -2706,7 +2706,11 @@
                 {
                     "roles": ["elites"]
                 }
-            ]
+            ],
+            "when": {
+                "if": "not contingent.is(subfaction:legiones-hereticus)",
+                "message": "Not with the Legiones Hereticus Rite of War"
+            }
         },
         "sons-of-bodt": {
             "id": "sons-of-bodt",
@@ -2736,7 +2740,11 @@
                 {
                     "roles": ["troop"]
                 }
-            ]
+            ],
+            "when": {
+                "if": "contingent.is(subfaction:legiones-hereticus)",
+                "message": "Legiones Hereticus Rite of War only"
+            }
         }
     },
     "slotOptions": {
@@ -2784,7 +2792,11 @@
                         "id": "exhortation-of-butchery"
                     }
                 }
-            ]
+            ],
+            "when": {
+                "if": "contingent.is(subfaction:legiones-hereticus)",
+                "message": "Legiones Hereticus Rite of War only"
+            }
         }
     },
     "unitModifiers": {

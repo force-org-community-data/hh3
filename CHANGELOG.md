@@ -13,6 +13,10 @@
     - Khârn the Bloody (World Eaters): Gorechild Reforged is not available with Angron in the Army.
     - Levy Troop (Imperialis Militia): bayonets need a Model with a militia rifle.
     - Command Troop (Imperialis Militia): one Bodyguard or Grenadier Bodyguard, not one of each, may have a Militia Special Weapon, a militia standard or a militia vox.
+- World Eaters and Emperor’s Children detachments follow their Rite of War, as the Legion's pages list them:
+    - World Eaters: Berserker Cadre only without the Legiones Hereticus Rite of War, Sons of Bodt and the Butcher-Surgeon Prime Advantage only with it.
+    - Emperor’s Children: Primacy Wing only without the Legiones Hereticus Rite of War, Brotherhood of the Phoenix only with it (and at 3,000 points or more, as before).
+    - Each was offered under either Rite of War.
 - Exchanges of the same item are one upgrade. Where a Model had a second upgrade beside the one for that item, under the same limits, its options have moved into it: the Headhunter Prime’s inferno pistol is an option of its “Pistol”, the Herald’s power fist of its “Melee weapon”. 46 upgrades on 38 Units are gone; every exchange is still there at the same cost.
     - Centurion and Praetorian Command Squads (with Jump Packs too): the combat shield is an option of “Pistol”, and is only open to a Model that exchanged its bolter for an item from the Legion Sergeant Melee Weapons list, as the rule says, whatever Legion weapon that item is later exchanged for. Any Model with a bolt pistol could take one. Taking more shields than the squad has such Models is flagged. This needs validator 2.18.0 (counting an upgrade's picks), and an app that supports it.
     - The Ashen Circle’s Iconoclast (inferno or plasma pistol) and the Dawnbreaker Champion (Perdition weapon or equinox blades) have one choice instead of two checkboxes.
