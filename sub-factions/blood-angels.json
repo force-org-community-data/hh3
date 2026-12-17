@@ -1466,46 +1466,45 @@
                     "kind": "weapon",
                     "id": "falling-star-power-spear",
                     "perModel": true,
-                    "profileId": "dawnbreaker-champion"
-                },
-                {
-                    "kind": "weapon",
-                    "id": "falling-star-power-spear",
-                    "perModel": true,
                     "profileId": "dawnbreaker"
                 }
             ],
             "upgrades": {
                 "option-1": {
                     "id": "option-1",
-                    "name": "Replace melee weapon with perdition weapon",
-                    "description": "The Dawnbreaker Champion in this Unit may have its Falling-star power spear exchanged for one Perdition weapon.",
+                    "name": "Melee weapon",
+                    "description": "The Dawnbreaker Champion in this Unit may have its Falling-star power spear exchanged for one Perdition weapon. Any Model in this Unit may have its falling-star power spear exchanged for one pair of equinox blades.",
                     "perModel": {
                         "type": "single"
                     },
                     "options": {
+                        "falling-star-power-spear": {
+                            "id": "falling-star-power-spear",
+                            "name": "Falling-star power spear",
+                            "cost": {
+                                "points": 0
+                            },
+                            "weaponRefs": ["falling-star-power-spear"]
+                        },
                         "perdition-weapon": {
                             "id": "perdition-weapon",
                             "name": "Perdition weapon",
                             "cost": {
                                 "points": 5
                             },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "falling-star-power-spear"
-                                    },
-                                    "to": {
-                                        "kind": "equipment",
-                                        "id": "perdition-weapons"
-                                    }
-                                }
-                            ]
+                            "equipmentRefs": ["perdition-weapons"]
+                        },
+                        "pair-of-equinox-blades": {
+                            "id": "pair-of-equinox-blades",
+                            "name": "Pair of equinox blades",
+                            "cost": {
+                                "points": 0
+                            },
+                            "weaponRefs": ["pair-of-equinox-blades"]
                         }
                     },
                     "profileId": "dawnbreaker-champion",
-                    "multiSelect": true
+                    "default": "falling-star-power-spear"
                 },
                 "option-2": {
                     "id": "option-2",
@@ -1556,37 +1555,6 @@
                     },
                     "multiSelect": true,
                     "profileId": "dawnbreaker"
-                },
-                "option-3-dawnbreaker-champion": {
-                    "id": "option-3-dawnbreaker-champion",
-                    "name": "Replace melee weapon with pair of equinox blades",
-                    "description": "Any Model in this Unit may have its falling-star power spear exchanged for one pair of equinox blades.",
-                    "perModel": {
-                        "type": "some"
-                    },
-                    "options": {
-                        "pair-of-equinox-blades": {
-                            "id": "pair-of-equinox-blades",
-                            "name": "pair of equinox blades",
-                            "cost": {
-                                "points": 0
-                            },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "falling-star-power-spear"
-                                    },
-                                    "to": {
-                                        "kind": "weapon",
-                                        "id": "pair-of-equinox-blades"
-                                    }
-                                }
-                            ]
-                        }
-                    },
-                    "multiSelect": true,
-                    "profileId": "dawnbreaker-champion"
                 }
             }
         },

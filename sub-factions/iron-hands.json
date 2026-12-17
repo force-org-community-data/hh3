@@ -1432,7 +1432,7 @@
                 "option-2-augmentor": {
                     "id": "option-2-augmentor",
                     "name": "Main weapon",
-                    "description": "Any Model in this Unit may have its combi-bolter exchanged for one of the following:",
+                    "description": "Any Model in this Unit may have its combi-bolter exchanged for one of the following: The Augmentor in this Unit may have its combi-bolter exchanged for one of the following:",
                     "perModel": {
                         "type": "some"
                     },
@@ -1460,25 +1460,6 @@
                                 "points": 10
                             },
                             "weaponRefs": ["graviton-gun"]
-                        }
-                    },
-                    "default": "combi-bolter",
-                    "profileId": "augmentor"
-                },
-                "option-3": {
-                    "id": "option-3",
-                    "name": "Special weapon",
-                    "description": "The Augmentor in this Unit may have its combi-bolter exchanged for one of the following:",
-                    "perModel": {
-                        "type": "single"
-                    },
-                    "options": {
-                        "none": {
-                            "id": "none",
-                            "name": "None",
-                            "cost": {
-                                "points": 0
-                            }
                         },
                         "volkite-culverin": {
                             "id": "volkite-culverin",
@@ -1486,18 +1467,7 @@
                             "cost": {
                                 "points": 10
                             },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "combi-bolter"
-                                    },
-                                    "to": {
-                                        "kind": "weapon",
-                                        "id": "volkite-culverin"
-                                    }
-                                }
-                            ]
+                            "weaponRefs": ["volkite-culverin"]
                         },
                         "graviton-shredder": {
                             "id": "graviton-shredder",
@@ -1505,22 +1475,11 @@
                             "cost": {
                                 "points": 15
                             },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "combi-bolter"
-                                    },
-                                    "to": {
-                                        "kind": "weapon",
-                                        "id": "graviton-shredder"
-                                    }
-                                }
-                            ]
+                            "weaponRefs": ["graviton-shredder"]
                         }
                     },
-                    "profileId": "augmentor",
-                    "default": "none"
+                    "default": "combi-bolter",
+                    "profileId": "augmentor"
                 },
                 "option-4": {
                     "id": "option-4",
@@ -1787,7 +1746,7 @@
                 "bolter-immortal-sergeant": {
                     "id": "bolter-immortal-sergeant",
                     "name": "Main weapon",
-                    "description": "Any Model in this Unit may have its bolter exchanged for one of the following:",
+                    "description": "Any Model in this Unit may have its bolter exchanged for one of the following: The Immortal Sergeant in this Unit may have its bolter exchanged for one item from the Legion Sergeant Melee Weapons list or one item from the Legion Combi-weapons list.",
                     "perModel": {
                         "type": "some"
                     },
@@ -1816,24 +1775,6 @@
                                 "points": 2
                             },
                             "weaponRefs": ["volkite-charger"]
-                        }
-                    },
-                    "profileId": "immortal-sergeant"
-                },
-                "option-1": {
-                    "id": "option-1",
-                    "name": "Replace main weapon with sergeant melee weapon or combi-weapon",
-                    "description": "The Immortal Sergeant in this Unit may have its bolter exchanged for one item from the Legion Sergeant Melee Weapons list or one item from the Legion Combi-weapons list.",
-                    "perModel": {
-                        "type": "single"
-                    },
-                    "options": {
-                        "none": {
-                            "id": "none",
-                            "name": "None",
-                            "cost": {
-                                "points": 0
-                            }
                         },
                         "legion-sergeant-melee-weapons": {
                             "id": "legion-sergeant-melee-weapons",
@@ -1844,12 +1785,7 @@
                             "target": "legion-combi-weapons"
                         }
                     },
-                    "profileId": "immortal-sergeant",
-                    "default": "none",
-                    "swapFrom": {
-                        "kind": "weapon",
-                        "id": "bolter"
-                    }
+                    "profileId": "immortal-sergeant"
                 },
                 "option-3": {
                     "id": "option-3",

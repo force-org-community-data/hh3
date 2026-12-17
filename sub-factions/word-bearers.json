@@ -240,46 +240,45 @@
                     "kind": "weapon",
                     "id": "akkadic-hand-flamer",
                     "perModel": true,
-                    "profileId": "iconoclast"
-                },
-                {
-                    "kind": "weapon",
-                    "id": "akkadic-hand-flamer",
-                    "perModel": true,
                     "profileId": "incendiary"
                 }
             ],
             "upgrades": {
                 "option-1": {
                     "id": "option-1",
-                    "name": "Replace pistol with inferno pistol",
-                    "description": "The Iconoclast may have its Akkadic hand flamer exchanged for one inferno pistol.",
+                    "name": "Pistol",
+                    "description": "The Iconoclast may have its Akkadic hand flamer exchanged for one inferno pistol. The Iconoclast in this Unit may have its Akkadic hand flamer exchanged for one plasma pistol.",
                     "perModel": {
                         "type": "single"
                     },
                     "options": {
+                        "akkadic-hand-flamer": {
+                            "id": "akkadic-hand-flamer",
+                            "name": "Akkadic Hand Flamer",
+                            "cost": {
+                                "points": 0
+                            },
+                            "weaponRefs": ["akkadic-hand-flamer"]
+                        },
                         "inferno-pistol": {
                             "id": "inferno-pistol",
-                            "name": "inferno pistol",
+                            "name": "Inferno pistol",
                             "cost": {
                                 "points": 15
                             },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "akkadic-hand-flamer"
-                                    },
-                                    "to": {
-                                        "kind": "weapon",
-                                        "id": "inferno-pistol"
-                                    }
-                                }
-                            ]
+                            "weaponRefs": ["inferno-pistol"]
+                        },
+                        "plasma-pistol": {
+                            "id": "plasma-pistol",
+                            "name": "Plasma pistol",
+                            "cost": {
+                                "points": 5
+                            },
+                            "weaponRefs": ["plasma-pistol"]
                         }
                     },
-                    "multiSelect": true,
-                    "profileId": "iconoclast"
+                    "profileId": "iconoclast",
+                    "default": "akkadic-hand-flamer"
                 },
                 "option-2": {
                     "id": "option-2",
@@ -300,37 +299,6 @@
                     },
                     "multiSelect": true,
                     "profileId": "iconoclast"
-                },
-                "option-3": {
-                    "id": "option-3",
-                    "name": "Replace pistol with plasma pistol",
-                    "description": "The Iconoclast in this Unit may have its Akkadic hand flamer exchanged for one plasma pistol.",
-                    "perModel": {
-                        "type": "single"
-                    },
-                    "options": {
-                        "plasma-pistol": {
-                            "id": "plasma-pistol",
-                            "name": "plasma pistol",
-                            "cost": {
-                                "points": 5
-                            },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "akkadic-hand-flamer"
-                                    },
-                                    "to": {
-                                        "kind": "weapon",
-                                        "id": "plasma-pistol"
-                                    }
-                                }
-                            ]
-                        }
-                    },
-                    "profileId": "iconoclast",
-                    "multiSelect": true
                 }
             }
         },
