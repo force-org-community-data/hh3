@@ -14,6 +14,7 @@
     - Levy Troop (Imperialis Militia): bayonets need a Model with a militia rifle.
     - Command Troop (Imperialis Militia): one Bodyguard or Grenadier Bodyguard, not one of each, may have a Militia Special Weapon, a militia standard or a militia vox.
 - Vehicle equipment and other one-Model choices whose rule says “one of each of the following” or “any of the following” take several items at once, as the rule allows: every Legion, Solar Auxilia and Mechanicum vehicle with hunter-killer missiles, searchlights, dozer blades or flare shields, the Magi's wargear, Solar Auxilia Sergeants' bayonet and blast-charger, and a few characters' wargear. Each was one choice of the list. 62 upgrades.
+    - In a squad each Model may take both: Solar Auxilia command sections and Lasrifle Sections have a “Blast-charger” choice beside “Bayonet”, and Deathshroud (Death Guard) “Grenade harness” beside “Melta bombs”. A blast-charger or grenade harness picked in a list saved before this change has to be picked again.
     - The Dracosan's hunter-killer missiles are their own choice of up to two, as the rule says. They were one missile.
     - Those upgrades no longer have a “None” option. A list saved with “None” picked shows it as no longer offered until it is removed.
 - World Eaters and Emperor’s Children detachments follow their Rite of War, as the Legion's pages list them:
