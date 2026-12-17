@@ -654,41 +654,10 @@
                     "multiSelect": true,
                     "profileId": "assault-legionary"
                 },
-                "chainsword-assault-sergeant": {
-                    "id": "chainsword-assault-sergeant",
-                    "name": "Replace melee weapon",
-                    "description": "Any Model in this Unit may have its chainsword exchanged for one chainaxe.",
-                    "perModel": {
-                        "type": "single"
-                    },
-                    "options": {
-                        "chainaxe": {
-                            "id": "chainaxe",
-                            "name": "chainaxe",
-                            "cost": {
-                                "points": 0
-                            },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "chainsword"
-                                    },
-                                    "to": {
-                                        "kind": "weapon",
-                                        "id": "chainaxe"
-                                    }
-                                }
-                            ]
-                        }
-                    },
-                    "multiSelect": true,
-                    "profileId": "assault-sergeant"
-                },
                 "option-1": {
                     "id": "option-1",
                     "name": "Melee weapon",
-                    "description": "The Assault Sergeant in this Unit may have its chainsword and/or bolt pistol exchanged for one item each from the Legion Sergeant Melee Weapons list.",
+                    "description": "The Assault Sergeant in this Unit may have its chainsword and/or bolt pistol exchanged for one item each from the Legion Sergeant Melee Weapons list. Any Model in this Unit may have its chainsword exchanged for one chainaxe.",
                     "perModel": {
                         "type": "single"
                     },
@@ -712,37 +681,10 @@
                         "id": "chainsword"
                     }
                 },
-                "option-1-bolt-pistol": {
-                    "id": "option-1-bolt-pistol",
-                    "name": "Replace pistol with sergeant melee weapon",
-                    "description": "The Assault Sergeant in this Unit may have its chainsword and/or bolt pistol exchanged for one item each from the Legion Sergeant Melee Weapons list.",
-                    "perModel": {
-                        "type": "single"
-                    },
-                    "options": {
-                        "none": {
-                            "id": "none",
-                            "name": "None",
-                            "cost": {
-                                "points": 0
-                            }
-                        },
-                        "legion-sergeant-melee-weapons": {
-                            "id": "legion-sergeant-melee-weapons",
-                            "target": "legion-sergeant-melee-weapons"
-                        }
-                    },
-                    "profileId": "assault-sergeant",
-                    "default": "none",
-                    "swapFrom": {
-                        "kind": "weapon",
-                        "id": "bolt-pistol"
-                    }
-                },
                 "option-2": {
                     "id": "option-2",
                     "name": "Pistol",
-                    "description": "The Assault Sergeant in this Unit may have its bolt pistol exchanged for one disintegrator pistol or one item from the Legion Pistols list.",
+                    "description": "The Assault Sergeant in this Unit may have its bolt pistol exchanged for one disintegrator pistol or one item from the Legion Pistols list. The Assault Sergeant in this Unit may have its chainsword and/or bolt pistol exchanged for one item each from the Legion Sergeant Melee Weapons list.",
                     "perModel": {
                         "type": "single"
                     },
@@ -760,7 +702,7 @@
                         },
                         "disintegrator-pistol": {
                             "id": "disintegrator-pistol",
-                            "name": "disintegrator pistol",
+                            "name": "Disintegrator pistol",
                             "cost": {
                                 "points": 5
                             },
@@ -776,6 +718,10 @@
                                     }
                                 }
                             ]
+                        },
+                        "legion-sergeant-melee-weapons": {
+                            "id": "legion-sergeant-melee-weapons",
+                            "target": "legion-sergeant-melee-weapons"
                         }
                     },
                     "profileId": "assault-sergeant",
@@ -900,7 +846,7 @@
                 },
                 "option-5-assault-sergeant": {
                     "id": "option-5-assault-sergeant",
-                    "name": "Replace pistol with combat shield",
+                    "name": "Replace pistol",
                     "description": "Every Model in this Unit may have its bolt pistol exchanged for a combat shield.",
                     "perModel": {
                         "type": "every"
@@ -3202,92 +3148,10 @@
                     },
                     "profileId": "veteran-champion"
                 },
-                "option-2": {
-                    "id": "option-2",
-                    "name": "Replace pistol",
-                    "description": "Any Model in this Unit whose bolter has been exchanged for an item from the Legion Sergeant Melee Weapons list may have its bolt pistol exchanged for one com...",
-                    "perModel": {
-                        "type": "some"
-                    },
-                    "options": {
-                        "combat-shield": {
-                            "id": "combat-shield",
-                            "name": "combat shield",
-                            "cost": {
-                                "points": 2
-                            },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "bolt-pistol"
-                                    },
-                                    "to": {
-                                        "kind": "equipment",
-                                        "id": "combat-shield"
-                                    }
-                                }
-                            ]
-                        }
-                    },
-                    "restrictions": {
-                        "exclusions": [],
-                        "required": [
-                            {
-                                "kind": "weapon",
-                                "id": "bolt-pistol"
-                            }
-                        ],
-                        "requiredAnd": true
-                    },
-                    "multiSelect": true,
-                    "profileId": "veteran"
-                },
-                "option-2-veteran-champion": {
-                    "id": "option-2-veteran-champion",
-                    "name": "Replace pistol with combat shield",
-                    "description": "Any Model in this Unit whose bolter has been exchanged for an item from the Legion Sergeant Melee Weapons list may have its bolt pistol exchanged for one com...",
-                    "perModel": {
-                        "type": "single"
-                    },
-                    "options": {
-                        "combat-shield": {
-                            "id": "combat-shield",
-                            "name": "combat shield",
-                            "cost": {
-                                "points": 2
-                            },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "bolt-pistol"
-                                    },
-                                    "to": {
-                                        "kind": "equipment",
-                                        "id": "combat-shield"
-                                    }
-                                }
-                            ]
-                        }
-                    },
-                    "restrictions": {
-                        "exclusions": [],
-                        "required": [
-                            {
-                                "kind": "weapon",
-                                "id": "bolt-pistol"
-                            }
-                        ],
-                        "requiredAnd": true
-                    },
-                    "multiSelect": true,
-                    "profileId": "veteran-champion"
-                },
                 "option-3": {
                     "id": "option-3",
                     "name": "Pistol",
-                    "description": "Any Model in this Unit may have its bolt pistol exchanged for one item from the Legion Pistols list.",
+                    "description": "Any Model in this Unit may have its bolt pistol exchanged for one item from the Legion Pistols list. Any Model in this Unit whose bolter has been exchanged for an item from the Legion Sergeant Melee Weapons list may have its bolt pistol exchanged for one com...",
                     "perModel": {
                         "type": "some"
                     },
@@ -3302,6 +3166,29 @@
                         "legion-pistols": {
                             "id": "legion-pistols",
                             "target": "legion-pistols"
+                        },
+                        "combat-shield": {
+                            "id": "combat-shield",
+                            "name": "Combat shield",
+                            "cost": {
+                                "points": 2
+                            },
+                            "swaps": [
+                                {
+                                    "from": {
+                                        "kind": "weapon",
+                                        "id": "bolt-pistol"
+                                    },
+                                    "to": {
+                                        "kind": "equipment",
+                                        "id": "combat-shield"
+                                    }
+                                }
+                            ],
+                            "when": {
+                                "if": "max(1, option.picks()) <= profile.picks(upgrade:legion-sergeant-melee-weapons)",
+                                "message": "Only a Model that exchanged its bolter for a melee weapon"
+                            }
                         }
                     },
                     "default": "none",
@@ -3314,7 +3201,7 @@
                 "option-3-veteran-champion": {
                     "id": "option-3-veteran-champion",
                     "name": "Pistol",
-                    "description": "Any Model in this Unit may have its bolt pistol exchanged for one item from the Legion Pistols list.",
+                    "description": "Any Model in this Unit may have its bolt pistol exchanged for one item from the Legion Pistols list. The Veteran Champion in this Unit may have its bolt pistol exchanged for one disintegrator pistol. Any Model in this Unit whose bolter has been exchanged for an item from the Legion Sergeant Melee Weapons list may have its bolt pistol exchanged for one com...",
                     "perModel": {
                         "type": "single"
                     },
@@ -3329,6 +3216,48 @@
                         "legion-pistols": {
                             "id": "legion-pistols",
                             "target": "legion-pistols"
+                        },
+                        "disintegrator-pistol": {
+                            "id": "disintegrator-pistol",
+                            "name": "Disintegrator pistol",
+                            "cost": {
+                                "points": 5
+                            },
+                            "swaps": [
+                                {
+                                    "from": {
+                                        "kind": "weapon",
+                                        "id": "bolt-pistol"
+                                    },
+                                    "to": {
+                                        "kind": "weapon",
+                                        "id": "disintegrator-pistol"
+                                    }
+                                }
+                            ]
+                        },
+                        "combat-shield": {
+                            "id": "combat-shield",
+                            "name": "Combat shield",
+                            "cost": {
+                                "points": 2
+                            },
+                            "swaps": [
+                                {
+                                    "from": {
+                                        "kind": "weapon",
+                                        "id": "bolt-pistol"
+                                    },
+                                    "to": {
+                                        "kind": "equipment",
+                                        "id": "combat-shield"
+                                    }
+                                }
+                            ],
+                            "when": {
+                                "if": "max(1, option.picks()) <= profile.picks(upgrade:legion-sergeant-melee-weapons)",
+                                "message": "Only a Model that exchanged its bolter for a melee weapon"
+                            }
                         }
                     },
                     "default": "none",
@@ -3369,37 +3298,6 @@
                         "kind": "weapon",
                         "id": "bolter"
                     }
-                },
-                "option-5": {
-                    "id": "option-5",
-                    "name": "Replace pistol with disintegrator pistol",
-                    "description": "The Veteran Champion in this Unit may have its bolt pistol exchanged for one disintegrator pistol.",
-                    "perModel": {
-                        "type": "single"
-                    },
-                    "options": {
-                        "disintegrator-pistol": {
-                            "id": "disintegrator-pistol",
-                            "name": "disintegrator pistol",
-                            "cost": {
-                                "points": 5
-                            },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "bolt-pistol"
-                                    },
-                                    "to": {
-                                        "kind": "weapon",
-                                        "id": "disintegrator-pistol"
-                                    }
-                                }
-                            ]
-                        }
-                    },
-                    "profileId": "veteran-champion",
-                    "multiSelect": true
                 },
                 "option-7": {
                     "id": "option-7",
@@ -9831,30 +9729,17 @@
                                 "points": 0
                             },
                             "weaponRefs": ["power-lance"]
-                        }
-                    },
-                    "default": "power-sword",
-                    "profileId": "herald-with-jump-pack"
-                },
-                "power-fist": {
-                    "id": "power-fist",
-                    "name": "Replace melee weapon",
-                    "description": "This Model may have its power weapon exchanged for one power fist.",
-                    "perModel": {
-                        "type": "single"
-                    },
-                    "options": {
+                        },
                         "power-fist": {
                             "id": "power-fist",
-                            "name": "power fist",
+                            "name": "Power fist",
                             "cost": {
                                 "points": 10
                             },
                             "weaponRefs": ["power-fist"]
                         }
                     },
-                    "multiSelect": true,
-                    "replaces": ["option-1"],
+                    "default": "power-sword",
                     "profileId": "herald-with-jump-pack"
                 },
                 "option-2": {
@@ -9977,30 +9862,17 @@
                                 "points": 0
                             },
                             "weaponRefs": ["power-lance"]
-                        }
-                    },
-                    "default": "power-sword",
-                    "profileId": "herald"
-                },
-                "power-fist": {
-                    "id": "power-fist",
-                    "name": "Replace melee weapon",
-                    "description": "This Model may have its power weapon exchanged for one power fist.",
-                    "perModel": {
-                        "type": "single"
-                    },
-                    "options": {
+                        },
                         "power-fist": {
                             "id": "power-fist",
-                            "name": "power fist",
+                            "name": "Power fist",
                             "cost": {
                                 "points": 10
                             },
                             "weaponRefs": ["power-fist"]
                         }
                     },
-                    "multiSelect": true,
-                    "replaces": ["option-1"],
+                    "default": "power-sword",
                     "profileId": "herald"
                 },
                 "option-2": {
@@ -10311,94 +10183,6 @@
                     },
                     "profileId": "indomitus-terminator-sergeant"
                 },
-                "option-3": {
-                    "id": "option-3",
-                    "name": "Replace melee weapon",
-                    "description": "The Indomitus Terminator Sergeant in this Unit may have its power fist exchanged for one power weapon.",
-                    "perModel": {
-                        "type": "single"
-                    },
-                    "options": {
-                        "power-sword": {
-                            "id": "power-sword",
-                            "name": "power sword",
-                            "cost": {
-                                "points": 0
-                            },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "power-fist"
-                                    },
-                                    "to": {
-                                        "kind": "weapon",
-                                        "id": "power-sword"
-                                    }
-                                }
-                            ]
-                        },
-                        "power-axe": {
-                            "id": "power-axe",
-                            "name": "power axe",
-                            "cost": {
-                                "points": 0
-                            },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "power-fist"
-                                    },
-                                    "to": {
-                                        "kind": "weapon",
-                                        "id": "power-axe"
-                                    }
-                                }
-                            ]
-                        },
-                        "power-maul": {
-                            "id": "power-maul",
-                            "name": "power maul",
-                            "cost": {
-                                "points": 0
-                            },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "power-fist"
-                                    },
-                                    "to": {
-                                        "kind": "weapon",
-                                        "id": "power-maul"
-                                    }
-                                }
-                            ]
-                        },
-                        "power-lance": {
-                            "id": "power-lance",
-                            "name": "power lance",
-                            "cost": {
-                                "points": 0
-                            },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "power-fist"
-                                    },
-                                    "to": {
-                                        "kind": "weapon",
-                                        "id": "power-lance"
-                                    }
-                                }
-                            ]
-                        }
-                    },
-                    "profileId": "indomitus-terminator-sergeant",
-                    "multiSelect": true
-                },
                 "option-4": {
                     "id": "option-4",
                     "name": "Melee weapon",
@@ -10438,7 +10222,7 @@
                 "option-4-indomitus-terminator-sergeant": {
                     "id": "option-4-indomitus-terminator-sergeant",
                     "name": "Melee weapon",
-                    "description": "Any Model in this Unit may have its power fist exchanged for one of the following:",
+                    "description": "Any Model in this Unit may have its power fist exchanged for one of the following: The Indomitus Terminator Sergeant in this Unit may have its power fist exchanged for one power weapon.",
                     "perModel": {
                         "type": "single"
                     },
@@ -10466,6 +10250,38 @@
                                 "points": 0
                             },
                             "weaponRefs": ["thunder-hammer"]
+                        },
+                        "power-sword": {
+                            "id": "power-sword",
+                            "name": "Power sword",
+                            "cost": {
+                                "points": 0
+                            },
+                            "weaponRefs": ["power-sword"]
+                        },
+                        "power-axe": {
+                            "id": "power-axe",
+                            "name": "Power axe",
+                            "cost": {
+                                "points": 0
+                            },
+                            "weaponRefs": ["power-axe"]
+                        },
+                        "power-maul": {
+                            "id": "power-maul",
+                            "name": "Power maul",
+                            "cost": {
+                                "points": 0
+                            },
+                            "weaponRefs": ["power-maul"]
+                        },
+                        "power-lance": {
+                            "id": "power-lance",
+                            "name": "Power lance",
+                            "cost": {
+                                "points": 0
+                            },
+                            "weaponRefs": ["power-lance"]
                         }
                     },
                     "default": "power-fist",
@@ -16209,30 +16025,17 @@
                                 "points": 0
                             },
                             "weaponRefs": ["power-lance"]
-                        }
-                    },
-                    "default": "power-sword",
-                    "profileId": "outrider-herald"
-                },
-                "power-fist": {
-                    "id": "power-fist",
-                    "name": "Replace melee weapon",
-                    "description": "This Model may have its power weapon exchanged for one power fist.",
-                    "perModel": {
-                        "type": "single"
-                    },
-                    "options": {
+                        },
                         "power-fist": {
                             "id": "power-fist",
-                            "name": "power fist",
+                            "name": "Power fist",
                             "cost": {
                                 "points": 10
                             },
                             "weaponRefs": ["power-fist"]
                         }
                     },
-                    "multiSelect": true,
-                    "replaces": ["option-1"],
+                    "default": "power-sword",
                     "profileId": "outrider-herald"
                 },
                 "option-2": {
@@ -19266,7 +19069,7 @@
                 "option-2-outrider-chosen-champion": {
                     "id": "option-2-outrider-chosen-champion",
                     "name": "Pistol",
-                    "description": "Any Model in this Unit may have its bolt pistol exchanged for one item from the Legion Pistols list or one combat shield.",
+                    "description": "Any Model in this Unit may have its bolt pistol exchanged for one item from the Legion Pistols list or one combat shield. The Outrider Chosen Champion in this Unit may have its bolt pistol exchanged for one disintegrator pistol.",
                     "perModel": {
                         "type": "single"
                     },
@@ -19285,46 +19088,23 @@
                         },
                         "combat-shield": {
                             "id": "combat-shield",
-                            "name": "combat shield",
+                            "name": "Combat shield",
                             "cost": {
                                 "points": 4
                             },
                             "equipmentRefs": ["combat-shield"]
+                        },
+                        "disintegrator-pistol": {
+                            "id": "disintegrator-pistol",
+                            "name": "Disintegrator pistol",
+                            "cost": {
+                                "points": 5
+                            },
+                            "weaponRefs": ["disintegrator-pistol"]
                         }
                     },
                     "default": "bolt-pistol",
                     "profileId": "outrider-chosen-champion"
-                },
-                "option-3": {
-                    "id": "option-3",
-                    "name": "Replace pistol",
-                    "description": "The Outrider Chosen Champion in this Unit may have its bolt pistol exchanged for one disintegrator pistol.",
-                    "perModel": {
-                        "type": "single"
-                    },
-                    "options": {
-                        "disintegrator-pistol": {
-                            "id": "disintegrator-pistol",
-                            "name": "disintegrator pistol",
-                            "cost": {
-                                "points": 5
-                            },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "bolt-pistol"
-                                    },
-                                    "to": {
-                                        "kind": "weapon",
-                                        "id": "disintegrator-pistol"
-                                    }
-                                }
-                            ]
-                        }
-                    },
-                    "profileId": "outrider-chosen-champion",
-                    "multiSelect": true
                 },
                 "option-4": {
                     "id": "option-4",
@@ -19595,7 +19375,7 @@
                 "option-2": {
                     "id": "option-2",
                     "name": "Melee weapon",
-                    "description": "The Outrider Sergeant in this Unit may have its chainsword exchanged for one item from the Legion Sergeant Melee Weapons list.",
+                    "description": "The Outrider Sergeant in this Unit may have its chainsword exchanged for one item from the Legion Sergeant Melee Weapons list. Any Model in this Unit may have their chainsword exchanged for one Astartes shotgun.",
                     "perModel": {
                         "type": "single"
                     },
@@ -19610,6 +19390,25 @@
                         "legion-sergeant-melee-weapons": {
                             "id": "legion-sergeant-melee-weapons",
                             "target": "legion-sergeant-melee-weapons"
+                        },
+                        "astartes-shotgun": {
+                            "id": "astartes-shotgun",
+                            "name": "Astartes shotgun",
+                            "cost": {
+                                "points": 0
+                            },
+                            "swaps": [
+                                {
+                                    "from": {
+                                        "kind": "weapon",
+                                        "id": "chainsword"
+                                    },
+                                    "to": {
+                                        "kind": "weapon",
+                                        "id": "astartes-shotgun"
+                                    }
+                                }
+                            ]
                         }
                     },
                     "profileId": "outrider-sergeant",
@@ -19760,37 +19559,6 @@
                     },
                     "multiSelect": true,
                     "profileId": "outrider"
-                },
-                "option-5-outrider-sergeant": {
-                    "id": "option-5-outrider-sergeant",
-                    "name": "Replace melee weapon",
-                    "description": "Any Model in this Unit may have their chainsword exchanged for one Astartes shotgun.",
-                    "perModel": {
-                        "type": "single"
-                    },
-                    "options": {
-                        "astartes-shotgun": {
-                            "id": "astartes-shotgun",
-                            "name": "Astartes shotgun",
-                            "cost": {
-                                "points": 0
-                            },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "chainsword"
-                                    },
-                                    "to": {
-                                        "kind": "weapon",
-                                        "id": "astartes-shotgun"
-                                    }
-                                }
-                            ]
-                        }
-                    },
-                    "multiSelect": true,
-                    "profileId": "outrider-sergeant"
                 }
             },
             "traits": ["Legiones Astartes"]
@@ -21555,92 +21323,10 @@
                     },
                     "profileId": "chosen-champion-with-jump-pack"
                 },
-                "option-2": {
-                    "id": "option-2",
-                    "name": "Replace pistol",
-                    "description": "Any Model in this Unit whose bolter has been exchanged for an item from the Legion Sergeant Melee Weapons list may have its bolt pistol exchanged for one com...",
-                    "perModel": {
-                        "type": "some"
-                    },
-                    "options": {
-                        "combat-shield": {
-                            "id": "combat-shield",
-                            "name": "combat shield",
-                            "cost": {
-                                "points": 2
-                            },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "bolt-pistol"
-                                    },
-                                    "to": {
-                                        "kind": "equipment",
-                                        "id": "combat-shield"
-                                    }
-                                }
-                            ]
-                        }
-                    },
-                    "restrictions": {
-                        "exclusions": [],
-                        "required": [
-                            {
-                                "kind": "weapon",
-                                "id": "bolt-pistol"
-                            }
-                        ],
-                        "requiredAnd": true
-                    },
-                    "multiSelect": true,
-                    "profileId": "chosen-with-jump-pack"
-                },
-                "option-2-chosen-champion-with-jump-pack": {
-                    "id": "option-2-chosen-champion-with-jump-pack",
-                    "name": "Replace pistol with combat shield",
-                    "description": "Any Model in this Unit whose bolter has been exchanged for an item from the Legion Sergeant Melee Weapons list may have its bolt pistol exchanged for one com...",
-                    "perModel": {
-                        "type": "single"
-                    },
-                    "options": {
-                        "combat-shield": {
-                            "id": "combat-shield",
-                            "name": "combat shield",
-                            "cost": {
-                                "points": 2
-                            },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "bolt-pistol"
-                                    },
-                                    "to": {
-                                        "kind": "equipment",
-                                        "id": "combat-shield"
-                                    }
-                                }
-                            ]
-                        }
-                    },
-                    "restrictions": {
-                        "exclusions": [],
-                        "required": [
-                            {
-                                "kind": "weapon",
-                                "id": "bolt-pistol"
-                            }
-                        ],
-                        "requiredAnd": true
-                    },
-                    "multiSelect": true,
-                    "profileId": "chosen-champion-with-jump-pack"
-                },
                 "option-3": {
                     "id": "option-3",
                     "name": "Pistol",
-                    "description": "Any Model in this Unit may have its bolt pistol exchanged for one item from the Legion Pistols list.",
+                    "description": "Any Model in this Unit may have its bolt pistol exchanged for one item from the Legion Pistols list. Any Model in this Unit whose bolter has been exchanged for an item from the Legion Sergeant Melee Weapons list may have its bolt pistol exchanged for one com...",
                     "perModel": {
                         "type": "some"
                     },
@@ -21655,6 +21341,29 @@
                         "legion-pistols": {
                             "id": "legion-pistols",
                             "target": "legion-pistols"
+                        },
+                        "combat-shield": {
+                            "id": "combat-shield",
+                            "name": "Combat shield",
+                            "cost": {
+                                "points": 2
+                            },
+                            "swaps": [
+                                {
+                                    "from": {
+                                        "kind": "weapon",
+                                        "id": "bolt-pistol"
+                                    },
+                                    "to": {
+                                        "kind": "equipment",
+                                        "id": "combat-shield"
+                                    }
+                                }
+                            ],
+                            "when": {
+                                "if": "max(1, option.picks()) <= profile.picks(upgrade:legion-sergeant-melee-weapons)",
+                                "message": "Only a Model that exchanged its bolter for a melee weapon"
+                            }
                         }
                     },
                     "default": "none",
@@ -21667,7 +21376,7 @@
                 "option-3-chosen-champion-with-jump-pack": {
                     "id": "option-3-chosen-champion-with-jump-pack",
                     "name": "Pistol",
-                    "description": "Any Model in this Unit may have its bolt pistol exchanged for one item from the Legion Pistols list.",
+                    "description": "Any Model in this Unit may have its bolt pistol exchanged for one item from the Legion Pistols list. The Chosen Champion with Jump Pack in this Unit may have its bolt pistol exchanged for one disintegrator pistol. Any Model in this Unit whose bolter has been exchanged for an item from the Legion Sergeant Melee Weapons list may have its bolt pistol exchanged for one com...",
                     "perModel": {
                         "type": "single"
                     },
@@ -21682,26 +21391,10 @@
                         "legion-pistols": {
                             "id": "legion-pistols",
                             "target": "legion-pistols"
-                        }
-                    },
-                    "default": "none",
-                    "swapFrom": {
-                        "kind": "weapon",
-                        "id": "bolt-pistol"
-                    },
-                    "profileId": "chosen-champion-with-jump-pack"
-                },
-                "option-4": {
-                    "id": "option-4",
-                    "name": "Replace pistol with disintegrator pistol",
-                    "description": "The Chosen Champion with Jump Pack in this Unit may have its bolt pistol exchanged for one disintegrator pistol.",
-                    "perModel": {
-                        "type": "single"
-                    },
-                    "options": {
+                        },
                         "disintegrator-pistol": {
                             "id": "disintegrator-pistol",
-                            "name": "disintegrator pistol",
+                            "name": "Disintegrator pistol",
                             "cost": {
                                 "points": 5
                             },
@@ -21717,10 +21410,37 @@
                                     }
                                 }
                             ]
+                        },
+                        "combat-shield": {
+                            "id": "combat-shield",
+                            "name": "Combat shield",
+                            "cost": {
+                                "points": 2
+                            },
+                            "swaps": [
+                                {
+                                    "from": {
+                                        "kind": "weapon",
+                                        "id": "bolt-pistol"
+                                    },
+                                    "to": {
+                                        "kind": "equipment",
+                                        "id": "combat-shield"
+                                    }
+                                }
+                            ],
+                            "when": {
+                                "if": "max(1, option.picks()) <= profile.picks(upgrade:legion-sergeant-melee-weapons)",
+                                "message": "Only a Model that exchanged its bolter for a melee weapon"
+                            }
                         }
                     },
-                    "profileId": "chosen-champion-with-jump-pack",
-                    "multiSelect": true
+                    "default": "none",
+                    "swapFrom": {
+                        "kind": "weapon",
+                        "id": "bolt-pistol"
+                    },
+                    "profileId": "chosen-champion-with-jump-pack"
                 },
                 "option-6": {
                     "id": "option-6",
@@ -22006,7 +21726,7 @@
                 "bolt-pistol-scimitar-chosen-champion": {
                     "id": "bolt-pistol-scimitar-chosen-champion",
                     "name": "Pistol",
-                    "description": "Any Model in this Unit may have its bolt pistol exchanged for one item from the Legion Pistols list or one combat shield.",
+                    "description": "Any Model in this Unit may have its bolt pistol exchanged for one item from the Legion Pistols list or one combat shield. The Scimitar Chosen Champion may have its bolt pistol exchanged for one disintegrator pistol.",
                     "perModel": {
                         "type": "single"
                     },
@@ -22026,11 +21746,19 @@
                         },
                         "combat-shield": {
                             "id": "combat-shield",
-                            "name": "combat shield",
+                            "name": "Combat shield",
                             "cost": {
                                 "points": 4
                             },
                             "equipmentRefs": ["combat-shield"]
+                        },
+                        "disintegrator-pistol": {
+                            "id": "disintegrator-pistol",
+                            "name": "Disintegrator pistol",
+                            "cost": {
+                                "points": 5
+                            },
+                            "weaponRefs": ["disintegrator-pistol"]
                         }
                     },
                     "profileId": "scimitar-chosen-champion"
@@ -22081,37 +21809,6 @@
                         }
                     },
                     "default": "chainsword",
-                    "profileId": "scimitar-chosen-champion"
-                },
-                "option-3": {
-                    "id": "option-3",
-                    "name": "Replace pistol",
-                    "description": "The Scimitar Chosen Champion may have its bolt pistol exchanged for one disintegrator pistol.",
-                    "perModel": {
-                        "type": "single"
-                    },
-                    "options": {
-                        "disintegrator-pistol": {
-                            "id": "disintegrator-pistol",
-                            "name": "disintegrator pistol",
-                            "cost": {
-                                "points": 5
-                            },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "bolt-pistol"
-                                    },
-                                    "to": {
-                                        "kind": "weapon",
-                                        "id": "disintegrator-pistol"
-                                    }
-                                }
-                            ]
-                        }
-                    },
-                    "multiSelect": true,
                     "profileId": "scimitar-chosen-champion"
                 },
                 "option-4": {
@@ -22506,92 +22203,10 @@
                     },
                     "profileId": "chosen-champion"
                 },
-                "option-2": {
-                    "id": "option-2",
-                    "name": "Replace pistol",
-                    "description": "Any Model in this Unit whose bolter has been exchanged for an item from the Legion Sergeant Melee Weapons list may have its bolt pistol exchanged for one com...",
-                    "perModel": {
-                        "type": "some"
-                    },
-                    "options": {
-                        "combat-shield": {
-                            "id": "combat-shield",
-                            "name": "combat shield",
-                            "cost": {
-                                "points": 2
-                            },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "bolt-pistol"
-                                    },
-                                    "to": {
-                                        "kind": "equipment",
-                                        "id": "combat-shield"
-                                    }
-                                }
-                            ]
-                        }
-                    },
-                    "restrictions": {
-                        "exclusions": [],
-                        "required": [
-                            {
-                                "kind": "weapon",
-                                "id": "bolt-pistol"
-                            }
-                        ],
-                        "requiredAnd": true
-                    },
-                    "multiSelect": true,
-                    "profileId": "chosen"
-                },
-                "option-2-chosen-champion": {
-                    "id": "option-2-chosen-champion",
-                    "name": "Replace pistol with combat shield",
-                    "description": "Any Model in this Unit whose bolter has been exchanged for an item from the Legion Sergeant Melee Weapons list may have its bolt pistol exchanged for one com...",
-                    "perModel": {
-                        "type": "single"
-                    },
-                    "options": {
-                        "combat-shield": {
-                            "id": "combat-shield",
-                            "name": "combat shield",
-                            "cost": {
-                                "points": 2
-                            },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "bolt-pistol"
-                                    },
-                                    "to": {
-                                        "kind": "equipment",
-                                        "id": "combat-shield"
-                                    }
-                                }
-                            ]
-                        }
-                    },
-                    "restrictions": {
-                        "exclusions": [],
-                        "required": [
-                            {
-                                "kind": "weapon",
-                                "id": "bolt-pistol"
-                            }
-                        ],
-                        "requiredAnd": true
-                    },
-                    "multiSelect": true,
-                    "profileId": "chosen-champion"
-                },
                 "option-3": {
                     "id": "option-3",
                     "name": "Pistol",
-                    "description": "Any Model in this Unit may have its bolt pistol exchanged for one item from the Legion Pistols list.",
+                    "description": "Any Model in this Unit may have its bolt pistol exchanged for one item from the Legion Pistols list. Any Model in this Unit whose bolter has been exchanged for an item from the Legion Sergeant Melee Weapons list may have its bolt pistol exchanged for one com...",
                     "perModel": {
                         "type": "some"
                     },
@@ -22606,6 +22221,29 @@
                         "legion-pistols": {
                             "id": "legion-pistols",
                             "target": "legion-pistols"
+                        },
+                        "combat-shield": {
+                            "id": "combat-shield",
+                            "name": "Combat shield",
+                            "cost": {
+                                "points": 2
+                            },
+                            "swaps": [
+                                {
+                                    "from": {
+                                        "kind": "weapon",
+                                        "id": "bolt-pistol"
+                                    },
+                                    "to": {
+                                        "kind": "equipment",
+                                        "id": "combat-shield"
+                                    }
+                                }
+                            ],
+                            "when": {
+                                "if": "max(1, option.picks()) <= profile.picks(upgrade:legion-sergeant-melee-weapons)",
+                                "message": "Only a Model that exchanged its bolter for a melee weapon"
+                            }
                         }
                     },
                     "default": "none",
@@ -22618,7 +22256,7 @@
                 "option-3-chosen-champion": {
                     "id": "option-3-chosen-champion",
                     "name": "Pistol",
-                    "description": "Any Model in this Unit may have its bolt pistol exchanged for one item from the Legion Pistols list.",
+                    "description": "Any Model in this Unit may have its bolt pistol exchanged for one item from the Legion Pistols list. The Chosen Champion in this Unit may have its bolt pistol exchanged for one disintegrator pistol. Any Model in this Unit whose bolter has been exchanged for an item from the Legion Sergeant Melee Weapons list may have its bolt pistol exchanged for one com...",
                     "perModel": {
                         "type": "single"
                     },
@@ -22633,26 +22271,10 @@
                         "legion-pistols": {
                             "id": "legion-pistols",
                             "target": "legion-pistols"
-                        }
-                    },
-                    "default": "none",
-                    "swapFrom": {
-                        "kind": "weapon",
-                        "id": "bolt-pistol"
-                    },
-                    "profileId": "chosen-champion"
-                },
-                "option-4": {
-                    "id": "option-4",
-                    "name": "Replace pistol with disintegrator pistol",
-                    "description": "The Chosen Champion in this Unit may have its bolt pistol exchanged for one disintegrator pistol.",
-                    "perModel": {
-                        "type": "single"
-                    },
-                    "options": {
+                        },
                         "disintegrator-pistol": {
                             "id": "disintegrator-pistol",
-                            "name": "disintegrator pistol",
+                            "name": "Disintegrator pistol",
                             "cost": {
                                 "points": 5
                             },
@@ -22668,10 +22290,37 @@
                                     }
                                 }
                             ]
+                        },
+                        "combat-shield": {
+                            "id": "combat-shield",
+                            "name": "Combat shield",
+                            "cost": {
+                                "points": 2
+                            },
+                            "swaps": [
+                                {
+                                    "from": {
+                                        "kind": "weapon",
+                                        "id": "bolt-pistol"
+                                    },
+                                    "to": {
+                                        "kind": "equipment",
+                                        "id": "combat-shield"
+                                    }
+                                }
+                            ],
+                            "when": {
+                                "if": "max(1, option.picks()) <= profile.picks(upgrade:legion-sergeant-melee-weapons)",
+                                "message": "Only a Model that exchanged its bolter for a melee weapon"
+                            }
                         }
                     },
-                    "profileId": "chosen-champion",
-                    "multiSelect": true
+                    "default": "none",
+                    "swapFrom": {
+                        "kind": "weapon",
+                        "id": "bolt-pistol"
+                    },
+                    "profileId": "chosen-champion"
                 },
                 "option-6": {
                     "id": "option-6",
@@ -24206,7 +23855,7 @@
                 "astartes-shotgun": {
                     "id": "astartes-shotgun",
                     "name": "Main weapon",
-                    "description": "The Recon Sergeant in this Unit may have its Astartes shotgun and/or bolt pistol exchanged for one item from the Legion Sergeant Melee Weapons list.",
+                    "description": "The Recon Sergeant in this Unit may have its Astartes shotgun and/or bolt pistol exchanged for one item from the Legion Sergeant Melee Weapons list. Any Model in this Unit may have its Astartes shotgun exchanged for one Nemesis bolter.",
                     "perModel": {
                         "type": "single"
                     },
@@ -24223,6 +23872,14 @@
                         "legion-sergeant-melee-weapons": {
                             "id": "legion-sergeant-melee-weapons",
                             "target": "legion-sergeant-melee-weapons"
+                        },
+                        "nemesis-bolter": {
+                            "id": "nemesis-bolter",
+                            "name": "Nemesis bolter",
+                            "cost": {
+                                "points": 5
+                            },
+                            "weaponRefs": ["nemesis-bolter"]
                         }
                     },
                     "profileId": "recon-sergeant"
@@ -24273,27 +23930,6 @@
                     },
                     "multiSelect": true,
                     "profileId": "recon-legionary"
-                },
-                "option-4-recon-sergeant": {
-                    "id": "option-4-recon-sergeant",
-                    "name": "Replace main weapon",
-                    "description": "Any Model in this Unit may have its Astartes shotgun exchanged for one Nemesis bolter.",
-                    "perModel": {
-                        "type": "single"
-                    },
-                    "options": {
-                        "nemesis-bolter": {
-                            "id": "nemesis-bolter",
-                            "name": "Nemesis bolter",
-                            "cost": {
-                                "points": 5
-                            },
-                            "weaponRefs": ["nemesis-bolter"]
-                        }
-                    },
-                    "multiSelect": true,
-                    "profileId": "recon-sergeant",
-                    "replaces": ["astartes-shotgun"]
                 },
                 "option-5": {
                     "id": "option-5",
@@ -26135,128 +25771,6 @@
                     },
                     "profileId": "scout-sergeant"
                 },
-                "option-1": {
-                    "id": "option-1",
-                    "name": "Replace main weapon with combi-weapon",
-                    "description": "The Scout Sergeant in this Unit may have its bolter exchanged for one item from the Legion Combi-weapons list or for one of the following:",
-                    "perModel": {
-                        "type": "single"
-                    },
-                    "options": {
-                        "none": {
-                            "id": "none",
-                            "name": "None",
-                            "cost": {
-                                "points": 0
-                            }
-                        },
-                        "power-sword": {
-                            "id": "power-sword",
-                            "name": "Power sword",
-                            "cost": {
-                                "points": 10
-                            },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "bolter"
-                                    },
-                                    "to": {
-                                        "kind": "weapon",
-                                        "id": "power-sword"
-                                    }
-                                }
-                            ]
-                        },
-                        "power-axe": {
-                            "id": "power-axe",
-                            "name": "Power axe",
-                            "cost": {
-                                "points": 10
-                            },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "bolter"
-                                    },
-                                    "to": {
-                                        "kind": "weapon",
-                                        "id": "power-axe"
-                                    }
-                                }
-                            ]
-                        },
-                        "power-maul": {
-                            "id": "power-maul",
-                            "name": "Power maul",
-                            "cost": {
-                                "points": 10
-                            },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "bolter"
-                                    },
-                                    "to": {
-                                        "kind": "weapon",
-                                        "id": "power-maul"
-                                    }
-                                }
-                            ]
-                        },
-                        "power-lance": {
-                            "id": "power-lance",
-                            "name": "Power lance",
-                            "cost": {
-                                "points": 10
-                            },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "bolter"
-                                    },
-                                    "to": {
-                                        "kind": "weapon",
-                                        "id": "power-lance"
-                                    }
-                                }
-                            ]
-                        },
-                        "power-fist": {
-                            "id": "power-fist",
-                            "name": "Power fist",
-                            "cost": {
-                                "points": 15
-                            },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "bolter"
-                                    },
-                                    "to": {
-                                        "kind": "weapon",
-                                        "id": "power-fist"
-                                    }
-                                }
-                            ]
-                        },
-                        "legion-combi-weapons": {
-                            "id": "legion-combi-weapons",
-                            "target": "legion-combi-weapons"
-                        }
-                    },
-                    "profileId": "scout-sergeant",
-                    "default": "none",
-                    "swapFrom": {
-                        "kind": "weapon",
-                        "id": "bolter"
-                    }
-                },
                 "option-2": {
                     "id": "option-2",
                     "name": "Melta bombs",
@@ -26324,7 +25838,7 @@
                 "option-4-scout-sergeant": {
                     "id": "option-4-scout-sergeant",
                     "name": "Main weapon",
-                    "description": "Any Model in this Unit may have its bolter exchanged for one of the following:",
+                    "description": "Any Model in this Unit may have its bolter exchanged for one of the following: The Scout Sergeant in this Unit may have its bolter exchanged for one item from the Legion Combi-weapons list or for one of the following:",
                     "perModel": {
                         "type": "single"
                     },
@@ -26360,6 +25874,50 @@
                                 "points": 0
                             },
                             "weaponRefs": ["astartes-shotgun"]
+                        },
+                        "power-sword": {
+                            "id": "power-sword",
+                            "name": "Power sword",
+                            "cost": {
+                                "points": 10
+                            },
+                            "weaponRefs": ["power-sword"]
+                        },
+                        "power-axe": {
+                            "id": "power-axe",
+                            "name": "Power axe",
+                            "cost": {
+                                "points": 10
+                            },
+                            "weaponRefs": ["power-axe"]
+                        },
+                        "power-maul": {
+                            "id": "power-maul",
+                            "name": "Power maul",
+                            "cost": {
+                                "points": 10
+                            },
+                            "weaponRefs": ["power-maul"]
+                        },
+                        "power-lance": {
+                            "id": "power-lance",
+                            "name": "Power lance",
+                            "cost": {
+                                "points": 10
+                            },
+                            "weaponRefs": ["power-lance"]
+                        },
+                        "power-fist": {
+                            "id": "power-fist",
+                            "name": "Power fist",
+                            "cost": {
+                                "points": 15
+                            },
+                            "weaponRefs": ["power-fist"]
+                        },
+                        "legion-combi-weapons": {
+                            "id": "legion-combi-weapons",
+                            "target": "legion-combi-weapons"
                         }
                     },
                     "default": "bolter",
@@ -29437,7 +28995,7 @@
                 "power-sword-tartaros-terminator-sergeant": {
                     "id": "power-sword-tartaros-terminator-sergeant",
                     "name": "Melee weapon",
-                    "description": "Any Model in this Unit may have its power weapon exchanged for one chainfist.",
+                    "description": "Any Model in this Unit may have its power weapon exchanged for one chainfist. The Terminator Sergeant in this Unit may have its power weapon exchanged for one item from the Legion Terminator Melee Weapons list.",
                     "perModel": {
                         "type": "single"
                     },
@@ -29477,39 +29035,16 @@
                         },
                         "chainfist": {
                             "id": "chainfist",
-                            "name": "chainfist",
+                            "name": "Chainfist",
                             "cost": {
                                 "points": 10
                             },
                             "weaponRefs": ["chainfist"]
-                        }
-                    },
-                    "profileId": "tartaros-terminator-sergeant"
-                },
-                "option-2": {
-                    "id": "option-2",
-                    "name": "Replace melee weapon with Terminator melee weapon",
-                    "description": "The Terminator Sergeant in this Unit may have its power weapon exchanged for one item from the Legion Terminator Melee Weapons list.",
-                    "perModel": {
-                        "type": "single"
-                    },
-                    "options": {
-                        "none": {
-                            "id": "none",
-                            "name": "None",
-                            "cost": {
-                                "points": 0
-                            }
                         },
                         "legion-terminator-melee-weapons": {
                             "id": "legion-terminator-melee-weapons",
                             "target": "legion-terminator-melee-weapons"
                         }
-                    },
-                    "default": "none",
-                    "swapFrom": {
-                        "kind": "weapon",
-                        "id": "power-sword"
                     },
                     "profileId": "tartaros-terminator-sergeant"
                 },
@@ -30658,7 +30193,7 @@
                 "bolt-pistol-veteran-assault-sergeant": {
                     "id": "bolt-pistol-veteran-assault-sergeant",
                     "name": "Pistol",
-                    "description": "Any Model in this Unit may have its bolt pistol exchanged for one combat shield or one item from the Legion Pistols list.",
+                    "description": "Any Model in this Unit may have its bolt pistol exchanged for one combat shield or one item from the Legion Pistols list. The Veteran Assault Sergeant in this Unit may have its bolt pistol exchanged for one disintegrator pistol.",
                     "perModel": {
                         "type": "single"
                     },
@@ -30678,45 +30213,22 @@
                         },
                         "combat-shield": {
                             "id": "combat-shield",
-                            "name": "combat shield",
+                            "name": "Combat shield",
                             "cost": {
                                 "points": 2
                             },
                             "equipmentRefs": ["combat-shield"]
-                        }
-                    },
-                    "profileId": "veteran-assault-sergeant"
-                },
-                "option-3": {
-                    "id": "option-3",
-                    "name": "Replace pistol",
-                    "description": "The Veteran Assault Sergeant in this Unit may have its bolt pistol exchanged for one disintegrator pistol.",
-                    "perModel": {
-                        "type": "single"
-                    },
-                    "options": {
+                        },
                         "disintegrator-pistol": {
                             "id": "disintegrator-pistol",
-                            "name": "disintegrator pistol",
+                            "name": "Disintegrator pistol",
                             "cost": {
                                 "points": 5
                             },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "bolt-pistol"
-                                    },
-                                    "to": {
-                                        "kind": "weapon",
-                                        "id": "disintegrator-pistol"
-                                    }
-                                }
-                            ]
+                            "weaponRefs": ["disintegrator-pistol"]
                         }
                     },
-                    "profileId": "veteran-assault-sergeant",
-                    "multiSelect": true
+                    "profileId": "veteran-assault-sergeant"
                 },
                 "option-4": {
                     "id": "option-4",

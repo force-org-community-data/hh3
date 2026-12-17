@@ -13,6 +13,11 @@
     - Khârn the Bloody (World Eaters): Gorechild Reforged is not available with Angron in the Army.
     - Levy Troop (Imperialis Militia): bayonets need a Model with a militia rifle.
     - Command Troop (Imperialis Militia): one Bodyguard or Grenadier Bodyguard, not one of each, may have a Militia Special Weapon, a militia standard or a militia vox.
+- Exchanges of the same item are one upgrade. Where a Model had a second upgrade beside the one for that item, under the same limits, its options have moved into it: the Headhunter Prime’s inferno pistol is an option of its “Pistol”, the Herald’s power fist of its “Melee weapon”. 46 upgrades on 38 Units are gone; every exchange is still there at the same cost.
+    - Centurion and Praetorian Command Squads (with Jump Packs too): the combat shield is an option of “Pistol”, and is only open to a Model that exchanged its bolter for an item from the Legion Sergeant Melee Weapons list, as the rule says, whatever Legion weapon that item is later exchanged for. Any Model with a bolt pistol could take one. Taking more shields than the squad has such Models is flagged. This needs validator 2.18.0 (counting an upgrade's picks), and an app that supports it.
+    - The Ashen Circle’s Iconoclast (inferno or plasma pistol) and the Dawnbreaker Champion (Perdition weapon or equinox blades) have one choice instead of two checkboxes.
+    - The Huscarl Terminator Sergeant’s Solarite power gauntlet (Imperial Fists) replaces its own power weapon. It took the Huscarl Terminators’ melee weapon upgrade away instead.
+    - An option picked from one of those upgrades in an army list saved before this change has to be picked again.
 - Exchanges that left wargear behind now take all of it:
     - Assault Squad: a heavy chainaxe or heavy chainsword takes the chainsword and the bolt pistol, or the combat shield and chainsword. The bolt pistol or shield was kept.
     - Crimson Paladins (Blood Angels): the Crimson Exemplar’s Perdition weapon takes its power sword and Coriolis pattern power shield. The shield was kept.
@@ -35,7 +40,7 @@
 - Scion Aspirant lowers Auto-repair (X) by 1 (5+ to 4+, 4+ to 3+), as well as giving Expendable (1).
 - Prime Conveyor is only offered to a Unit of a single Vehicle Model without the Super-heavy Sub-Type, as its rule says.
 - Aucteller (Questoris Familia) gives Precision (5+) to the Knight’s melee weapons, a special-rule effect with the `weapons` filter of validator 2.17.0. A weapon with a ranged and a melee profile, such as the Atrapos phasecutter, gains it on its melee profile only. Questoris Familia now defines the Precision rule. It was rule text only.
-- The validator dependency and `minValidatorVersion` move to 2.17.0, so the data needs an app that supports validator 2.17.0.
+- The validator dependency moves to 2.18.1 and `minValidatorVersion` to 2.18.0, so the data needs an app that supports validator 2.18.0.
 - Legiones Astartes: every “exchange its X and Y for one pair of lightning claws” option takes both weapons. Before, the pair of lightning claws sat in the swap list for one weapon and left the other in place (a Tartaros Terminator kept its power weapon as well), or swapped one weapon only (Gorgon Terminators kept their combi-bolter).
     - The claws are their own upgrade, as the Praetor’s are. On a single Model (the Praetor, Centurion, Delegatus and Warmonger in Terminator Armour, Optae, and each Sergeant or Champion) it takes the place of the upgrades holding both weapons. On a squad’s Models each pick swaps one of each weapon for one pair of lightning claws, so the rest of the squad keeps its gear; `replaces` there would take both upgrades away from every Model.
     - Covers the Cataphractii, Tartaros and Indomitus Terminator Squads and Command Squads, the Centurion and Praetorian Command Squads (their bolt pistol goes too), the Terminator characters and Optae above, Lernaean Terminators (Alpha Legion), Atramentar Flay-clade (Night Lords), Sekhmet Terminator Cabal (Thousand Sons), Justaerin (Sons of Horus) and the Death’s Champion of the Dark Sons of Death (White Scars).
