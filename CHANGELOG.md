@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Legion combi-disintegrator: adds its Disintegrator (Secondary) profile (R24, FP1, RS4, AP3, D2, Overload (1), Limited (1), Combi, Disintegrator). It only had its bolter.
+- Conversion beam weapons name their range bands Close, Medium and Far, as the books do: the Legion conversion beam cannon, heavy conversion beam cannon and inversion beamer (their profiles had no name), the Mechanicum conversion beamer and Moirax conversion beamer, and the Questoris conversion beam desolator array and Moirax conversion beamer (each band repeated the weapon's name).
+- Phosphex canister shot (Rapier Battery) and phosphex shells (Arquitor Bombard) are weapons with their own profile, given by the option that buys them, instead of an extra profile on every quad launcher and Morbus bombard that only works with the option. A Land Raider Achilles's quad launcher no longer shows a phosphex profile it could never use. The options keep their ids and costs.
+- Arquitor Bombard: phosphex shells need its Morbus bombard. They could be taken with another Centreline weapon.
 - Imperialis Militia lasrifle: only its Lasrifle profile (R30, FP1, RS3, AP6, D1, Heavy (FP)). It also had the Solar Auxilia Blast-charger\* profile, which needs a blast-charger, and no Militia Model can take one.
 - New army lists start at a 3,000 point limit. The data set no limit, so the app offered its own default. Saved lists keep theirs.
 - Rapier Battery (Legiones Astartes) and Rapier Section (Solar Auxilia): the “Main weapon” of each Rapier Carrier starts on its Gravis heavy bolter battery or Gravis multi-laser array instead of “None”, and every Carrier in the Unit may exchange it, as the datasheet says. Only one Carrier could, and the others kept the starting weapon. The other options keep their ids; a list saved with “None” picked shows it as no longer offered until it is removed.
