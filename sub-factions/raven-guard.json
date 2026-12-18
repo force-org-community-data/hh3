@@ -1003,14 +1003,6 @@
                         "legion-combi-weapons": {
                             "id": "legion-combi-weapons",
                             "target": "legion-combi-weapons"
-                        },
-                        "pair-of-ravens-talons": {
-                            "id": "pair-of-ravens-talons",
-                            "name": "pair of Raven’s Talons",
-                            "cost": {
-                                "points": 10
-                            },
-                            "weaponRefs": ["pair-of-ravens-talons"]
                         }
                     },
                     "profileId": "deliverer"
@@ -1035,14 +1027,6 @@
                         "legion-combi-weapons": {
                             "id": "legion-combi-weapons",
                             "target": "legion-combi-weapons"
-                        },
-                        "pair-of-ravens-talons": {
-                            "id": "pair-of-ravens-talons",
-                            "name": "pair of Raven’s Talons",
-                            "cost": {
-                                "points": 10
-                            },
-                            "weaponRefs": ["pair-of-ravens-talons"]
                         }
                     },
                     "profileId": "deliverer-chieftain"
@@ -1242,6 +1226,80 @@
                         }
                     },
                     "default": "power-sword",
+                    "profileId": "deliverer-chieftain"
+                },
+                "pair-of-ravens-talons": {
+                    "id": "pair-of-ravens-talons",
+                    "name": "Replace both weapons",
+                    "description": "Any Model in this Unit may have its combi-bolter and power weapon exchanged for one pair of Raven’s Talons.",
+                    "perModel": {
+                        "type": "some"
+                    },
+                    "options": {
+                        "pair-of-ravens-talons": {
+                            "id": "pair-of-ravens-talons",
+                            "name": "Pair of Raven’s Talons",
+                            "cost": {
+                                "points": 10
+                            },
+                            "swaps": [
+                                {
+                                    "from": [
+                                        {
+                                            "kind": "weapon",
+                                            "id": "combi-bolter"
+                                        },
+                                        {
+                                            "kind": "weapon",
+                                            "id": "power-sword"
+                                        }
+                                    ],
+                                    "to": {
+                                        "kind": "weapon",
+                                        "id": "pair-of-ravens-talons"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    "multiSelect": true,
+                    "profileId": "deliverer"
+                },
+                "pair-of-ravens-talons-deliverer-chieftain": {
+                    "id": "pair-of-ravens-talons-deliverer-chieftain",
+                    "name": "Replace both weapons",
+                    "description": "Any Model in this Unit may have its combi-bolter and power weapon exchanged for one pair of Raven’s Talons.",
+                    "perModel": {
+                        "type": "single"
+                    },
+                    "options": {
+                        "pair-of-ravens-talons": {
+                            "id": "pair-of-ravens-talons",
+                            "name": "Pair of Raven’s Talons",
+                            "cost": {
+                                "points": 10
+                            },
+                            "swaps": [
+                                {
+                                    "from": [
+                                        {
+                                            "kind": "weapon",
+                                            "id": "combi-bolter"
+                                        },
+                                        {
+                                            "kind": "weapon",
+                                            "id": "power-sword"
+                                        }
+                                    ],
+                                    "to": {
+                                        "kind": "weapon",
+                                        "id": "pair-of-ravens-talons"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    "multiSelect": true,
                     "profileId": "deliverer-chieftain"
                 }
             }
