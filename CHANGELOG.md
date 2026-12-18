@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Imperialis Militia lasrifle: only its Lasrifle profile (R30, FP1, RS3, AP6, D1, Heavy (FP)). It also had the Solar Auxilia Blast-charger\* profile, which needs a blast-charger, and no Militia Model can take one.
 - New army lists start at a 3,000 point limit. The data set no limit, so the app offered its own default. Saved lists keep theirs.
 - Rapier Battery (Legiones Astartes) and Rapier Section (Solar Auxilia): the “Main weapon” of each Rapier Carrier starts on its Gravis heavy bolter battery or Gravis multi-laser array instead of “None”, and every Carrier in the Unit may exchange it, as the datasheet says. Only one Carrier could, and the others kept the starting weapon. The other options keep their ids; a list saved with “None” picked shows it as no longer offered until it is removed.
 - Rapier Battery: each Rapier Crew is two Legionaries and one Rapier Carrier, as the datasheet says. It had one Legionary.
