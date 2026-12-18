@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+- Exchanges a datasheet allows for either of two weapons are offered for both. Only one of the two could be exchanged:
+    - Veteran Tactical Squad: the Veteran Sergeant's bolter, as well as its bolt pistol, for an item from the Legion Sergeant Melee Weapons list.
+    - Seeker Squad: the Seeker Sergeant's kraken bolter, as well as its bolt pistol, for an item from the Legion Sergeant Melee Weapons list.
+    - Optae (with Jump Pack too): the bolt pistol, as well as the bolter, for an item from the Legion Sergeant Melee Weapons list.
+    - Primus Medicae (with Jump Pack too): the bolt pistol, as well as the chainsword, for an item from the Legion Officer Wargear list.
+    - Praetor in Saturnine Terminator Armour: the Saturnine disruption fist, as well as the Saturnine war axe, for a Saturnine concussion hammer (one or the other).
+    - Red Butchers (World Eaters): the Devoured's power axe, as well as its combi-bolter, for a power fist, chainfist or thunder hammer.
+- Exchanges that left a replaced weapon behind:
+    - Raven Guard Deliverers Squad: a pair of Raven's Talons takes the place of both the combi-bolter and the power weapon. The Model kept its power weapon. The exchange is its own “Replace both weapons” choice, so talons picked in a list saved before this change have to be picked again.
+    - Grey Slayer Pack (Space Wolves): the Huscarl's pair of lightning claws takes the place of its bolter, bolt pistol and Fenrisian axe, and needs all three. The Huscarl kept its bolter, and could take the claws without one.
+- Two exchanges that were missing: a Terror Squad's Headsman (Night Lords) may take a chainblade, and a Numerologist (Thousand Sons) a bolter.
 - Legion combi-disintegrator: adds its Disintegrator (Secondary) profile (R24, FP1, RS4, AP3, D2, Overload (1), Limited (1), Combi, Disintegrator). It only had its bolter.
 - Conversion beam weapons name their range bands Close, Medium and Far, as the books do: the Legion conversion beam cannon, heavy conversion beam cannon and inversion beamer (their profiles had no name), the Mechanicum conversion beamer and Moirax conversion beamer, and the Questoris conversion beam desolator array and Moirax conversion beamer (each band repeated the weapon's name).
 - Phosphex canister shot (Rapier Battery) and phosphex shells (Arquitor Bombard) are weapons with their own profile, given by the option that buys them, instead of an extra profile on every quad launcher and Morbus bombard that only works with the option. A Land Raider Achilles's quad launcher no longer shows a phosphex profile it could never use. The options keep their ids and costs.
