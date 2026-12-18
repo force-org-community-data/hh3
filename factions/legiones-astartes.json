@@ -362,7 +362,7 @@
                             "cost": {
                                 "points": 20
                             },
-                            "equipmentRefs": ["phosphex-shells"],
+                            "weaponRefs": ["phosphex-shells"],
                             "when": {
                                 "if": "list.count(@siege-breakers) >= 1",
                                 "message": "Needs a Siege Breaker in the Army"
@@ -370,7 +370,14 @@
                         }
                     },
                     "multiSelect": true,
-                    "profileId": "arquitor"
+                    "profileId": "arquitor",
+                    "limitBy": [
+                        {
+                            "kind": "weapon",
+                            "id": "morbus-bombard",
+                            "count": 1
+                        }
+                    ]
                 },
                 "option-2": {
                     "id": "option-2",
@@ -23515,7 +23522,7 @@
                             "cost": {
                                 "points": 15
                             },
-                            "equipmentRefs": ["phosphex-canister-shot"],
+                            "weaponRefs": ["phosphex-canister-shot"],
                             "when": {
                                 "if": "list.count(@siege-breakers) >= 1",
                                 "message": "Needs a Siege Breaker in the Army"
@@ -32760,7 +32767,7 @@
             "template": "ranged",
             "profiles": [
                 {
-                    "name": "",
+                    "name": "Close",
                     "stats": {
                         "r": "<15",
                         "fp": "1",
@@ -32781,7 +32788,7 @@
                     ]
                 },
                 {
-                    "name": "",
+                    "name": "Medium",
                     "stats": {
                         "r": "15-30",
                         "fp": "1",
@@ -32802,7 +32809,7 @@
                     ]
                 },
                 {
-                    "name": "",
+                    "name": "Far",
                     "stats": {
                         "r": ">30-45",
                         "fp": "1",
@@ -33830,7 +33837,7 @@
             "template": "ranged",
             "profiles": [
                 {
-                    "name": "",
+                    "name": "Close",
                     "stats": {
                         "r": "<15",
                         "fp": "1",
@@ -33851,7 +33858,7 @@
                     ]
                 },
                 {
-                    "name": "",
+                    "name": "Medium",
                     "stats": {
                         "r": "15-30",
                         "fp": "1",
@@ -33872,7 +33879,7 @@
                     ]
                 },
                 {
-                    "name": "",
+                    "name": "Far",
                     "stats": {
                         "r": ">30-45",
                         "fp": "1",
@@ -34127,7 +34134,7 @@
             "template": "ranged",
             "profiles": [
                 {
-                    "name": "",
+                    "name": "Close",
                     "stats": {
                         "r": "<15",
                         "fp": "1",
@@ -34148,7 +34155,7 @@
                     ]
                 },
                 {
-                    "name": "",
+                    "name": "Medium",
                     "stats": {
                         "r": "15-30",
                         "fp": "1",
@@ -34819,39 +34826,6 @@
                         {
                             "id": "pinning",
                             "value": "1"
-                        }
-                    ]
-                },
-                {
-                    "name": "Phosphex shell*",
-                    "stats": {
-                        "r": "24",
-                        "fp": "1",
-                        "rs": "5",
-                        "ap": "3",
-                        "d": "1"
-                    },
-                    "traits": ["Phosphex"],
-                    "specialRules": [
-                        {
-                            "id": "blast",
-                            "value": "5\""
-                        },
-                        {
-                            "id": "barrage",
-                            "value": "1"
-                        },
-                        {
-                            "id": "poisoned",
-                            "value": "3+"
-                        },
-                        {
-                            "id": "panic",
-                            "value": "3"
-                        },
-                        {
-                            "id": "breaching",
-                            "value": "5+"
                         }
                     ]
                 }
@@ -35979,39 +35953,6 @@
                         },
                         {
                             "id": "armourbane"
-                        }
-                    ]
-                },
-                {
-                    "name": "Phosphex canister shot*",
-                    "stats": {
-                        "r": "24",
-                        "fp": "1",
-                        "rs": "5",
-                        "ap": "3",
-                        "d": "1"
-                    },
-                    "traits": ["Phosphex"],
-                    "specialRules": [
-                        {
-                            "id": "blast",
-                            "value": "3\""
-                        },
-                        {
-                            "id": "barrage",
-                            "value": "1"
-                        },
-                        {
-                            "id": "poisoned",
-                            "value": "3+"
-                        },
-                        {
-                            "id": "panic",
-                            "value": "3"
-                        },
-                        {
-                            "id": "breaching",
-                            "value": "5+"
                         }
                     ]
                 }
@@ -37901,6 +37842,30 @@
                             "id": "combi"
                         }
                     ]
+                },
+                {
+                    "name": "Disintegrator (Secondary)",
+                    "stats": {
+                        "r": "24",
+                        "fp": "1",
+                        "rs": "4",
+                        "ap": "3",
+                        "d": "2"
+                    },
+                    "traits": ["Disintegrator"],
+                    "specialRules": [
+                        {
+                            "id": "overload",
+                            "value": "1"
+                        },
+                        {
+                            "id": "limited",
+                            "value": "1"
+                        },
+                        {
+                            "id": "combi"
+                        }
+                    ]
                 }
             ]
         },
@@ -37947,6 +37912,86 @@
                         {
                             "id": "precision",
                             "value": "6+"
+                        }
+                    ]
+                }
+            ]
+        },
+        "phosphex-canister-shot": {
+            "id": "phosphex-canister-shot",
+            "name": "Phosphex canister shot",
+            "template": "ranged",
+            "profiles": [
+                {
+                    "name": "Phosphex canister shot",
+                    "stats": {
+                        "r": "24",
+                        "fp": "1",
+                        "rs": "5",
+                        "ap": "3",
+                        "d": "1"
+                    },
+                    "traits": ["Phosphex"],
+                    "specialRules": [
+                        {
+                            "id": "blast",
+                            "value": "3\""
+                        },
+                        {
+                            "id": "barrage",
+                            "value": "1"
+                        },
+                        {
+                            "id": "poisoned",
+                            "value": "3+"
+                        },
+                        {
+                            "id": "panic",
+                            "value": "3"
+                        },
+                        {
+                            "id": "breaching",
+                            "value": "5+"
+                        }
+                    ]
+                }
+            ]
+        },
+        "phosphex-shells": {
+            "id": "phosphex-shells",
+            "name": "Phosphex shells",
+            "template": "ranged",
+            "profiles": [
+                {
+                    "name": "Phosphex shells",
+                    "stats": {
+                        "r": "24",
+                        "fp": "1",
+                        "rs": "5",
+                        "ap": "3",
+                        "d": "1"
+                    },
+                    "traits": ["Phosphex"],
+                    "specialRules": [
+                        {
+                            "id": "blast",
+                            "value": "5\""
+                        },
+                        {
+                            "id": "barrage",
+                            "value": "1"
+                        },
+                        {
+                            "id": "poisoned",
+                            "value": "3+"
+                        },
+                        {
+                            "id": "panic",
+                            "value": "3"
+                        },
+                        {
+                            "id": "breaching",
+                            "value": "5+"
                         }
                     ]
                 }
@@ -38115,11 +38160,6 @@
             "id": "occulix-targeting-auspex",
             "name": "Occulix Targeting Auspex",
             "text": "When a Model with an occulix targeting auspex is selected to make a Shooting Attack, if that Model’s Unit remained Stationary in the Controlling Player’s preceding Movement Phase, that Model gains the Firing Protocols (2) Special Rule until the Shooting Attack is fully resolved."
-        },
-        "phosphex-shells": {
-            "id": "phosphex-shells",
-            "name": "phosphex shells",
-            "text": "Phosphex shells let this Model’s Morbus bombard use its Phosphex shell* profile, which it may only use if this Model has phosphex shells."
         },
         "point-defence": {
             "id": "point-defence",
@@ -38367,11 +38407,6 @@
                     }
                 ]
             }
-        },
-        "phosphex-canister-shot": {
-            "id": "phosphex-canister-shot",
-            "name": "phosphex canister shot",
-            "text": "Phosphex canister shot lets this Model’s quad launcher use its Phosphex canister shot* profile, which it may only use if this Model has phosphex canister shot."
         }
     },
     "upgrades": {
