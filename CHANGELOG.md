@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 2.1.0
 
 - Exchanges a datasheet allows for either of two weapons are offered for both. Only one of the two could be exchanged:
     - Veteran Tactical Squad: the Veteran Sergeant's bolter, as well as its bolt pistol, for an item from the Legion Sergeant Melee Weapons list.
@@ -24,6 +24,9 @@
 - Rapier Battery: each Rapier Crew is two Legionaries and one Rapier Carrier, as the datasheet says. It had one Legionary.
 - Rapier Battery and Rapier Section: the bolter, bolt pistol, lasrifle and grenades are on the crew, and the main weapon on the Rapier Carrier only. Each Model had all of them.
 - Inductii Squads (every Legion) can no longer take a Prime Advantage, as their Inductii rule says. They could take Master Sergeant, Combat Veterans, Logistical Benefit, Clade Operative, Cult Operative, True Believers, Petty Warlord (Oath of Moment: In Disgrace all are Equal) and their Legion's Prime Advantage where it was open to Troops (Revenants, The Unfavoured, Wraiths, Duty Before Death, Telekine Shift, The Sagyar Mazan, Zealous Assault). An Inductii Squad may still fill a Prime slot. A list saved with a Prime Advantage on one shows it as no longer offered until it is removed.
+- Weapons and configurations a datasheet says a Unit must take are marked as required, so an app that supports it (validator 2.19.0) shows an issue until one is chosen: the main weapon of the Armistos, Heavy Support Squad, Tactical Support Squad and Veteran Heavy Support Squad, the Mastodon's sponson weapons and the Thanatar Siege Maniple's configuration. Nothing changes in an app without it.
+- Contemptor Dreadnought: the havoc launcher no longer sets a `min` and `max` that did nothing. It could and can be taken once.
+- The validator dependency moves to 2.19.0. `minValidatorVersion` stays 2.18.0, so apps that support validator 2.18.0 can still load the data.
 
 ## 2.0.0
 
