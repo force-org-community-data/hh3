@@ -733,6 +733,37 @@
                         "id": "bolt-pistol"
                     }
                 },
+                "option-5-assault-sergeant": {
+                    "id": "option-5-assault-sergeant",
+                    "name": "Replace pistol",
+                    "description": "Every Model in this Unit may have its bolt pistol exchanged for a combat shield.",
+                    "perModel": {
+                        "type": "every"
+                    },
+                    "options": {
+                        "combat-shield": {
+                            "id": "combat-shield",
+                            "name": "combat shield",
+                            "cost": {
+                                "points": 2
+                            },
+                            "swaps": [
+                                {
+                                    "from": {
+                                        "kind": "weapon",
+                                        "id": "bolt-pistol"
+                                    },
+                                    "to": {
+                                        "kind": "equipment",
+                                        "id": "combat-shield"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    "multiSelect": true,
+                    "profileId": "assault-sergeant"
+                },
                 "option-3": {
                     "id": "option-3",
                     "name": "Replace both weapons",
@@ -845,37 +876,6 @@
                     },
                     "multiSelect": true,
                     "profileId": "assault-legionary"
-                },
-                "option-5-assault-sergeant": {
-                    "id": "option-5-assault-sergeant",
-                    "name": "Replace pistol",
-                    "description": "Every Model in this Unit may have its bolt pistol exchanged for a combat shield.",
-                    "perModel": {
-                        "type": "every"
-                    },
-                    "options": {
-                        "combat-shield": {
-                            "id": "combat-shield",
-                            "name": "combat shield",
-                            "cost": {
-                                "points": 2
-                            },
-                            "swaps": [
-                                {
-                                    "from": {
-                                        "kind": "weapon",
-                                        "id": "bolt-pistol"
-                                    },
-                                    "to": {
-                                        "kind": "equipment",
-                                        "id": "combat-shield"
-                                    }
-                                }
-                            ]
-                        }
-                    },
-                    "multiSelect": true,
-                    "profileId": "assault-sergeant"
                 },
                 "option-7": {
                     "id": "option-7",
@@ -3339,7 +3339,10 @@
                         "required": [
                             {
                                 "kind": "weapon",
-                                "id": "bolter"
+                                "id": "bolter",
+                                "profiles": {
+                                    "noneOf": ["sergeant"]
+                                }
                             }
                         ],
                         "requiredAnd": true
@@ -3349,7 +3352,10 @@
                         {
                             "kind": "weapon",
                             "id": "bolter",
-                            "count": 1
+                            "count": 1,
+                            "profiles": {
+                                "noneOf": ["sergeant"]
+                            }
                         }
                     ]
                 },
@@ -3391,7 +3397,10 @@
                         "required": [
                             {
                                 "kind": "weapon",
-                                "id": "bolter"
+                                "id": "bolter",
+                                "profiles": {
+                                    "anyOf": ["sergeant"]
+                                }
                             }
                         ],
                         "requiredAnd": true
@@ -3401,7 +3410,10 @@
                         {
                             "kind": "weapon",
                             "id": "bolter",
-                            "count": 1
+                            "count": 1,
+                            "profiles": {
+                                "anyOf": ["sergeant"]
+                            }
                         }
                     ]
                 },
@@ -21437,7 +21449,10 @@
                         "required": [
                             {
                                 "kind": "weapon",
-                                "id": "bolter"
+                                "id": "bolter",
+                                "profiles": {
+                                    "noneOf": ["sergeant"]
+                                }
                             }
                         ],
                         "requiredAnd": true
@@ -21447,7 +21462,10 @@
                         {
                             "kind": "weapon",
                             "id": "bolter",
-                            "count": 1
+                            "count": 1,
+                            "profiles": {
+                                "noneOf": ["sergeant"]
+                            }
                         }
                     ]
                 },
@@ -21489,7 +21507,10 @@
                         "required": [
                             {
                                 "kind": "weapon",
-                                "id": "bolter"
+                                "id": "bolter",
+                                "profiles": {
+                                    "anyOf": ["sergeant"]
+                                }
                             }
                         ],
                         "requiredAnd": true
@@ -21499,7 +21520,10 @@
                         {
                             "kind": "weapon",
                             "id": "bolter",
-                            "count": 1
+                            "count": 1,
+                            "profiles": {
+                                "anyOf": ["sergeant"]
+                            }
                         }
                     ]
                 },
@@ -22317,7 +22341,10 @@
                         "required": [
                             {
                                 "kind": "weapon",
-                                "id": "bolter"
+                                "id": "bolter",
+                                "profiles": {
+                                    "noneOf": ["sergeant"]
+                                }
                             }
                         ],
                         "requiredAnd": true
@@ -22327,7 +22354,10 @@
                         {
                             "kind": "weapon",
                             "id": "bolter",
-                            "count": 1
+                            "count": 1,
+                            "profiles": {
+                                "noneOf": ["sergeant"]
+                            }
                         }
                     ]
                 },
@@ -22369,7 +22399,10 @@
                         "required": [
                             {
                                 "kind": "weapon",
-                                "id": "bolter"
+                                "id": "bolter",
+                                "profiles": {
+                                    "anyOf": ["sergeant"]
+                                }
                             }
                         ],
                         "requiredAnd": true
@@ -22379,7 +22412,10 @@
                         {
                             "kind": "weapon",
                             "id": "bolter",
-                            "count": 1
+                            "count": 1,
+                            "profiles": {
+                                "anyOf": ["sergeant"]
+                            }
                         }
                     ]
                 },
@@ -25840,7 +25876,10 @@
                         "required": [
                             {
                                 "kind": "weapon",
-                                "id": "bolter"
+                                "id": "bolter",
+                                "profiles": {
+                                    "noneOf": ["sergeant"]
+                                }
                             }
                         ],
                         "requiredAnd": true
@@ -25850,7 +25889,10 @@
                         {
                             "kind": "weapon",
                             "id": "bolter",
-                            "count": 1
+                            "count": 1,
+                            "profiles": {
+                                "noneOf": ["sergeant"]
+                            }
                         }
                     ]
                 },
@@ -25892,7 +25934,10 @@
                         "required": [
                             {
                                 "kind": "weapon",
-                                "id": "bolter"
+                                "id": "bolter",
+                                "profiles": {
+                                    "anyOf": ["sergeant"]
+                                }
                             }
                         ],
                         "requiredAnd": true
@@ -25902,7 +25947,10 @@
                         {
                             "kind": "weapon",
                             "id": "bolter",
-                            "count": 1
+                            "count": 1,
+                            "profiles": {
+                                "anyOf": ["sergeant"]
+                            }
                         }
                     ]
                 }
@@ -27815,7 +27863,10 @@
                         "required": [
                             {
                                 "kind": "weapon",
-                                "id": "bolter"
+                                "id": "bolter",
+                                "profiles": {
+                                    "noneOf": ["sergeant"]
+                                }
                             }
                         ],
                         "requiredAnd": true
@@ -27825,7 +27876,10 @@
                         {
                             "kind": "weapon",
                             "id": "bolter",
-                            "count": 1
+                            "count": 1,
+                            "profiles": {
+                                "noneOf": ["sergeant"]
+                            }
                         }
                     ]
                 },
@@ -27867,7 +27921,10 @@
                         "required": [
                             {
                                 "kind": "weapon",
-                                "id": "bolter"
+                                "id": "bolter",
+                                "profiles": {
+                                    "anyOf": ["sergeant"]
+                                }
                             }
                         ],
                         "requiredAnd": true
@@ -27877,7 +27934,10 @@
                         {
                             "kind": "weapon",
                             "id": "bolter",
-                            "count": 1
+                            "count": 1,
+                            "profiles": {
+                                "anyOf": ["sergeant"]
+                            }
                         }
                     ]
                 }
@@ -30921,9 +30981,9 @@
                     "id": "option-1",
                     "name": "Main weapon",
                     "description": "Every Model in this Unit must have one of the following selected for it:",
-                    "min": 1,
+                    "min": "unit.models() - 1",
                     "perModel": {
-                        "type": "every"
+                        "type": "some"
                     },
                     "options": {
                         "legion-heavy-weapons": {
@@ -30957,8 +31017,9 @@
                     "id": "option-1-veteran-support-sergeant",
                     "name": "Main weapon",
                     "description": "Every Model in this Unit must have one of the following selected for it:",
+                    "min": 1,
                     "perModel": {
-                        "type": "every"
+                        "type": "single"
                     },
                     "options": {
                         "legion-heavy-weapons": {
@@ -30986,8 +31047,7 @@
                             "weaponRefs": ["disintegrator-blaster"]
                         }
                     },
-                    "profileId": "veteran-support-sergeant",
-                    "mirrorOf": "option-1"
+                    "profileId": "veteran-support-sergeant"
                 },
                 "option-2": {
                     "id": "option-2",
@@ -31452,7 +31512,10 @@
                         "required": [
                             {
                                 "kind": "weapon",
-                                "id": "bolter"
+                                "id": "bolter",
+                                "profiles": {
+                                    "noneOf": ["sergeant"]
+                                }
                             }
                         ],
                         "requiredAnd": true
@@ -31462,7 +31525,10 @@
                         {
                             "kind": "weapon",
                             "id": "bolter",
-                            "count": 1
+                            "count": 1,
+                            "profiles": {
+                                "noneOf": ["sergeant"]
+                            }
                         }
                     ]
                 },
@@ -31504,7 +31570,10 @@
                         "required": [
                             {
                                 "kind": "weapon",
-                                "id": "bolter"
+                                "id": "bolter",
+                                "profiles": {
+                                    "anyOf": ["sergeant"]
+                                }
                             }
                         ],
                         "requiredAnd": true
@@ -31514,7 +31583,10 @@
                         {
                             "kind": "weapon",
                             "id": "bolter",
-                            "count": 1
+                            "count": 1,
+                            "profiles": {
+                                "anyOf": ["sergeant"]
+                            }
                         }
                     ]
                 }
