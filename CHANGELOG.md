@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.1.1
+
+- Shrapnel pistols and bolters (Iron Warriors) and asphyx pistols and bolters (Thousand Sons) can be taken by some of a squad's Models. Ticking one gave it to every Model of that profile still holding the bolt pistol or bolter. This covers the Legions, their Shattered Legions and their Panoply of Old.
+- Veteran Heavy Support Squad: each Model picks its own weapon, as its datasheet doesn't say they must all have the same item. Every Model must have one, and an app that supports it (validator 2.19.0) shows an issue until they do. The Veteran Support Sergeant's weapon no longer follows the squad's.
+- Assault Squad: the Assault Sergeant's combat shield and chainsword can be exchanged for a pair of lightning claws. The claws cost their points, but the Sergeant kept the shield and chainsword.
+- Bayonets are limited to the Models that have a bolter, with the Sergeant or Champion and the rest of the squad counted apart: Tactical Squad, Veteran Tactical Squad, Scout Squad, Centurion Command Squad and Praetorian Command Squad (with Jump Packs too). Each counted the whole Unit's bolters, so one bayonet too many could be taken once some bolters were exchanged. A list with too many loses the extra ones the next time the Unit is edited.
+- Upgrade and option ids are the same, and the options picked in saved army lists stay as they are. Models added to a squad later no longer take shrapnel or asphyx weapons, or a Veteran Heavy Support Squad's weapon, by themselves.
+
 ## 2.1.0
 
 - Exchanges a datasheet allows for either of two weapons are offered for both. Only one of the two could be exchanged:
